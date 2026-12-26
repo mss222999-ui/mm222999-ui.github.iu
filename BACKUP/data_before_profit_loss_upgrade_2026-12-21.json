@@ -1,0 +1,5942 @@
+{
+  "sales": [
+    {
+      "id": "INV-868592",
+      "date": "2026-12-02",
+      "time": "৫:১৮:৩৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "NID Photocopy Combo 3",
+      "qty": 4,
+      "price": 10,
+      "total": 40
+    },
+    {
+      "id": "INV-451594",
+      "date": "2026-12-02",
+      "time": "১২:৩৯:০৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Stiker",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-672694",
+      "date": "2026-11-30",
+      "time": "৫:২৩:৫৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Passport Photo  4ch",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-330343",
+      "date": "2026-11-30",
+      "time": "২:০৮:৩৭ PM",
+      "customer": "Mokter",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-687589",
+      "date": "2026-11-30",
+      "time": "১:২০:৫৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Passport Photo  4ch",
+      "qty": 1,
+      "price": 80,
+      "total": 80
+    },
+    {
+      "id": "INV-816919",
+      "date": "2026-11-30",
+      "time": "১০:৫৩:৪৭ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "print",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-122569",
+      "date": "2026-11-29",
+      "time": "১০:১৯:৪৫ PM",
+      "customer": "Shop",
+      "product": "Sonali A4 70 gsm",
+      "qty": 1,
+      "price": 0,
+      "total": 0
+    },
+    {
+      "id": "INV-412260",
+      "date": "2026-11-29",
+      "time": "৯:২৩:০৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "SMC ORS",
+      "qty": 5,
+      "price": 6,
+      "total": 30
+    },
+    {
+      "id": "INV-820340",
+      "date": "2026-11-29",
+      "time": "৮:৪৬:৪৩ PM",
+      "customer": "munni",
+      "product": "Bl Gold 400",
+      "qty": 1,
+      "price": 400,
+      "total": 400
+    },
+    {
+      "id": "INV-558445",
+      "date": "2026-11-29",
+      "time": "৮:২৬:২৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-487406",
+      "date": "2026-11-29",
+      "time": "৮:০৫:২৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "online",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-829297",
+      "date": "2026-11-29",
+      "time": "৬:০৩:৩৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Dista Khata",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-653187",
+      "date": "2026-11-29",
+      "time": "৬:০২:৪৬ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Car",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-681120",
+      "date": "2026-11-29",
+      "time": "৬:০২:২৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Fresh Math khata 32",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-763369",
+      "date": "2026-11-29",
+      "time": "৬:০২:১৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Fresh Bangla khata 32",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-335606",
+      "date": "2026-11-29",
+      "time": "৬:০২:০৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Fresh Math khata 35",
+      "qty": 1,
+      "price": 35,
+      "total": 35
+    },
+    {
+      "id": "INV-405589",
+      "date": "2026-11-29",
+      "time": "৬:০১:৪৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Fresh Bangla khata 35",
+      "qty": 1,
+      "price": 35,
+      "total": 35
+    },
+    {
+      "id": "INV-686175",
+      "date": "2026-11-29",
+      "time": "৫:৩৫:২৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "belun",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-818691",
+      "date": "2026-11-29",
+      "time": "৫:৩৫:১৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "pc",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-740348",
+      "date": "2026-11-29",
+      "time": "৫:৩৫:০৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Bl sim kit",
+      "qty": 1,
+      "price": 250,
+      "total": 250
+    },
+    {
+      "id": "INV-440021",
+      "date": "2026-11-29",
+      "time": "১:৪৪:০৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Bl sim kit",
+      "qty": 1,
+      "price": 300,
+      "total": 300
+    },
+    {
+      "id": "INV-976623",
+      "date": "2026-11-29",
+      "time": "১:৪৩:৪৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 150,
+      "total": 150
+    },
+    {
+      "id": "INV-415690",
+      "date": "2026-11-29",
+      "time": "১:২৪:২৮ PM",
+      "customer": "petr",
+      "product": "Petra Pencil Black",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-221439",
+      "date": "2026-11-29",
+      "time": "১:০০:৪৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "primt",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-704392",
+      "date": "2026-11-29",
+      "time": "১১:৫৩:৪৯ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "pc",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-742048",
+      "date": "2026-11-29",
+      "time": "১১:৩৮:৫৯ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Aroma' pens 36",
+      "qty": 2,
+      "price": 10,
+      "total": 20
+    },
+    {
+      "id": "INV-480901",
+      "date": "2026-11-29",
+      "time": "১১:২৪:৩৮ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "pc",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-378890",
+      "date": "2026-11-28",
+      "time": "১০:৫১:৪৬ PM",
+      "customer": "A Rahim",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-675701",
+      "date": "2026-11-28",
+      "time": "১০:৫১:১২ PM",
+      "customer": "Liton Vai",
+      "product": "Calculator 4S/8S",
+      "qty": 1,
+      "price": 260,
+      "total": 260
+    },
+    {
+      "id": "INV-122219",
+      "date": "2026-11-28",
+      "time": "১০:৪১:৪০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-469523",
+      "date": "2026-11-28",
+      "time": "৭:২০:০১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "print",
+      "qty": 4,
+      "price": 10,
+      "total": 40
+    },
+    {
+      "id": "INV-106968",
+      "date": "2026-11-28",
+      "time": "৭:১৯:৪০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Passport Photo  4ch",
+      "qty": 2,
+      "price": 60,
+      "total": 120
+    },
+    {
+      "id": "INV-344165",
+      "date": "2026-11-28",
+      "time": "৭:১৮:৫৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Party Balun",
+      "qty": 4,
+      "price": 20,
+      "total": 80
+    },
+    {
+      "id": "INV-550990",
+      "date": "2026-11-28",
+      "time": "৭:১৮:৩৭ PM",
+      "customer": "Sohag Vi",
+      "product": "Teletalk sim",
+      "qty": 1,
+      "price": 400,
+      "total": 400
+    },
+    {
+      "id": "INV-792393",
+      "date": "2026-11-28",
+      "time": "৬:৩৪:৫৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "NID Lamaniting",
+      "qty": 1,
+      "price": 180,
+      "total": 180
+    },
+    {
+      "id": "INV-164087",
+      "date": "2026-11-28",
+      "time": "৫:৪৯:৪৬ PM",
+      "customer": "Abdullah Gift",
+      "product": "Aroma' pens 36",
+      "qty": 2,
+      "price": 10,
+      "total": 20
+    },
+    {
+      "id": "INV-470837",
+      "date": "2026-11-28",
+      "time": "৫:৪৯:৩১ PM",
+      "customer": "Abdullah Gift",
+      "product": "Baik",
+      "qty": 2,
+      "price": 30,
+      "total": 60
+    },
+    {
+      "id": "INV-288982",
+      "date": "2026-11-28",
+      "time": "৫:৪৯:১০ PM",
+      "customer": "Abdullah Gift",
+      "product": "Car",
+      "qty": 2,
+      "price": 30,
+      "total": 60
+    },
+    {
+      "id": "INV-335391",
+      "date": "2026-11-28",
+      "time": "১:০৭:২২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Bl sim kit",
+      "qty": 1,
+      "price": 300,
+      "total": 300
+    },
+    {
+      "id": "INV-745017",
+      "date": "2026-11-28",
+      "time": "১২:৫৪:৪৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Gp sim Gold",
+      "qty": 1,
+      "price": 400,
+      "total": 400
+    },
+    {
+      "id": "INV-746127",
+      "date": "2026-11-27",
+      "time": "৮:২৫:৪৫ PM",
+      "customer": "Rabaya Zinnat",
+      "product": "Cirkle SIm Kit",
+      "qty": 1,
+      "price": 300,
+      "total": 300
+    },
+    {
+      "id": "INV-656434",
+      "date": "2026-11-27",
+      "time": "৭:৫৮:৪৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Mini Jali' (mesh) nets",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-511151",
+      "date": "2026-11-27",
+      "time": "৭:৪৯:৪১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Fresh English khata 32",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-972342",
+      "date": "2026-11-27",
+      "time": "৭:৪৯:৩২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Fresh Bangla khata 32",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-871739",
+      "date": "2026-11-27",
+      "time": "৭:৪৩:৪০ PM",
+      "customer": "Jiour Rahman",
+      "product": "Gp sim Kit",
+      "qty": 1,
+      "price": 400,
+      "total": 400
+    },
+    {
+      "id": "INV-748849",
+      "date": "2026-11-27",
+      "time": "৭:৩৪:৪৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Photo  Lamaniting",
+      "qty": 1,
+      "price": 100,
+      "total": 100
+    },
+    {
+      "id": "INV-241048",
+      "date": "2026-11-27",
+      "time": "৭:৩৪:১৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "NID Lamaniting",
+      "qty": 1,
+      "price": 200,
+      "total": 200
+    },
+    {
+      "id": "INV-571789",
+      "date": "2026-11-27",
+      "time": "৭:৩৪:০৬ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-681768",
+      "date": "2026-11-27",
+      "time": "৬:১৪:২৫ PM",
+      "customer": "Shop",
+      "product": "Robi Minute Card 30",
+      "qty": 10,
+      "price": 30,
+      "total": 300
+    },
+    {
+      "id": "INV-303909",
+      "date": "2026-11-27",
+      "time": "৫:৩৯:২০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Account Opening",
+      "qty": 1,
+      "price": 75,
+      "total": 75
+    },
+    {
+      "id": "INV-237662",
+      "date": "2026-11-27",
+      "time": "৫:৩৮:৪১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "NID Lamaniting",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-298465",
+      "date": "2026-11-26",
+      "time": "৭:১০:০৬ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 80,
+      "total": 80
+    },
+    {
+      "id": "INV-683745",
+      "date": "2026-11-26",
+      "time": "১২:৪৩:৪৯ PM",
+      "customer": "Farhad",
+      "product": "Passport Photo  4ch",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-124010",
+      "date": "2026-11-26",
+      "time": "১২:০০:০২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photo",
+      "qty": 2,
+      "price": 60,
+      "total": 120
+    },
+    {
+      "id": "INV-452241",
+      "date": "2026-11-25",
+      "time": "৮:৩৭:৩৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-441564",
+      "date": "2026-11-25",
+      "time": "৮:০৯:৫৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-588409",
+      "date": "2026-11-25",
+      "time": "৭:৪৯:৪০ PM",
+      "customer": "Jiku",
+      "product": "G-10 Golden Wing",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-741003",
+      "date": "2026-11-25",
+      "time": "৭:৪২:৪৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Super Glue",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-517858",
+      "date": "2026-11-25",
+      "time": "৬:২৫:৫৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "steker",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-847786",
+      "date": "2026-11-25",
+      "time": "৬:২২:৪৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-734475",
+      "date": "2026-11-25",
+      "time": "৫:৪০:৩৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "print",
+      "qty": 3,
+      "price": 10,
+      "total": 30
+    },
+    {
+      "id": "INV-405500",
+      "date": "2026-11-25",
+      "time": "৫:৩৯:৫৬ PM",
+      "customer": "Mehebur Begum",
+      "product": "Gp sim",
+      "qty": 1,
+      "price": 250,
+      "total": 250
+    },
+    {
+      "id": "INV-684552",
+      "date": "2026-11-25",
+      "time": "১২:৩৬:০৭ PM",
+      "customer": "Mahin",
+      "product": "Online",
+      "qty": 1,
+      "price": 150,
+      "total": 150
+    },
+    {
+      "id": "INV-438960",
+      "date": "2026-11-25",
+      "time": "১২:৩৫:৩৭ PM",
+      "customer": "SABBIR HOSSEN",
+      "product": "NID Card",
+      "qty": 1,
+      "price": 170,
+      "total": 170
+    },
+    {
+      "id": "INV-762735",
+      "date": "2026-11-25",
+      "time": "১২:৩৫:১৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "print",
+      "qty": 5,
+      "price": 10,
+      "total": 50
+    },
+    {
+      "id": "INV-690295",
+      "date": "2026-11-25",
+      "time": "১২:৩৪:৫০ PM",
+      "customer": "Mintu Vai Castomar",
+      "product": "Tin Return",
+      "qty": 2,
+      "price": 650,
+      "total": 1300
+    },
+    {
+      "id": "INV-596049",
+      "date": "2026-11-24",
+      "time": "১০:৫৮:০৯ PM",
+      "customer": "shipon",
+      "product": "print",
+      "qty": 1,
+      "price": 90,
+      "total": 90
+    },
+    {
+      "id": "INV-522251",
+      "date": "2026-11-24",
+      "time": "১০:০৪:০৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Photo",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-597502",
+      "date": "2026-11-24",
+      "time": "১০:০৩:৫২ PM",
+      "customer": "Taijul Vai",
+      "product": "Petra' colored pencils -large",
+      "qty": 1,
+      "price": 150,
+      "total": 150
+    },
+    {
+      "id": "INV-132609",
+      "date": "2026-11-24",
+      "time": "৯:৩৭:০৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Banglalink Minet 40",
+      "qty": 19,
+      "price": 40,
+      "total": 760
+    },
+    {
+      "id": "INV-935594",
+      "date": "2026-11-24",
+      "time": "৮:৫৩:৪৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-751340",
+      "date": "2026-11-24",
+      "time": "৮:৩২:৫৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Online Tecket",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-756744",
+      "date": "2026-11-24",
+      "time": "৮:৩২:৩৩ PM",
+      "customer": "Sumon",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 80,
+      "total": 80
+    },
+    {
+      "id": "INV-522253",
+      "date": "2026-11-24",
+      "time": "৭:৫৪:২০ PM",
+      "customer": "Rayhan Ck",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 90,
+      "total": 90
+    },
+    {
+      "id": "INV-173298",
+      "date": "2026-11-24",
+      "time": "৫:৫৮:০৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 150,
+      "total": 150
+    },
+    {
+      "id": "INV-663639",
+      "date": "2026-11-24",
+      "time": "১:৪৬:৩৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 70,
+      "total": 70
+    },
+    {
+      "id": "INV-951598",
+      "date": "2026-11-24",
+      "time": "১:২৬:৩৭ PM",
+      "customer": "Hasan sas",
+      "product": "Sonali A4 70 gsm",
+      "qty": 1,
+      "price": 0,
+      "total": 0
+    },
+    {
+      "id": "INV-382529",
+      "date": "2026-11-24",
+      "time": "১:১৩:১২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-890541",
+      "date": "2026-11-24",
+      "time": "১:০০:৫৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Colour Paper",
+      "qty": 5,
+      "price": 2,
+      "total": 10
+    },
+    {
+      "id": "INV-153538",
+      "date": "2026-11-24",
+      "time": "১১:২০:৪৭ AM",
+      "customer": "আলমগির",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 100,
+      "total": 100
+    },
+    {
+      "id": "INV-767326",
+      "date": "2026-11-23",
+      "time": "৮:৫৭:৩১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-872181",
+      "date": "2026-11-23",
+      "time": "৮:৫০:৪৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-850165",
+      "date": "2026-11-23",
+      "time": "৮:৫০:২৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 140,
+      "total": 140
+    },
+    {
+      "id": "INV-870814",
+      "date": "2026-11-23",
+      "time": "৭:২২:০৮ PM",
+      "customer": "Hasan sas",
+      "product": "Sonali A4 70 gsm",
+      "qty": 1,
+      "price": 0,
+      "total": 0
+    },
+    {
+      "id": "INV-561710",
+      "date": "2026-11-23",
+      "time": "৭:২১:০৬ PM",
+      "customer": "Hasan sas",
+      "product": "Sonali LD 70 gsm",
+      "qty": 1,
+      "price": 0,
+      "total": 0
+    },
+    {
+      "id": "INV-761538",
+      "date": "2026-11-23",
+      "time": "১২:৪৬:০৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 20,
+      "price": 3,
+      "total": 60
+    },
+    {
+      "id": "INV-502712",
+      "date": "2026-11-23",
+      "time": "১২:৪৫:২৯ PM",
+      "customer": "জাহাঙ্গির ও খলিল",
+      "product": "ষ্ট্যাম্প ও লিখনি ৩",
+      "qty": 3,
+      "price": 216,
+      "total": 648
+    },
+    {
+      "id": "INV-452083",
+      "date": "2026-11-23",
+      "time": "১০:৩৩:২৬ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "জিকিমিকি",
+      "qty": 20,
+      "price": 5,
+      "total": 100
+    },
+    {
+      "id": "INV-843523",
+      "date": "2026-11-23",
+      "time": "১০:৩২:৫০ AM",
+      "customer": "Muskan",
+      "product": "English KHata 35",
+      "qty": 2,
+      "price": 35,
+      "total": 70
+    },
+    {
+      "id": "INV-997943",
+      "date": "2026-11-23",
+      "time": "১০:৩২:২০ AM",
+      "customer": "Muskan",
+      "product": "Bangla khata 35",
+      "qty": 2,
+      "price": 35,
+      "total": 70
+    },
+    {
+      "id": "INV-787618",
+      "date": "2026-11-22",
+      "time": "৯:৩৫:১১ PM",
+      "customer": "Sandha rani Sarkar",
+      "product": "GD",
+      "qty": 1,
+      "price": 200,
+      "total": 200
+    },
+    {
+      "id": "INV-357295",
+      "date": "2026-11-22",
+      "time": "৮:৪৯:০৫ PM",
+      "customer": "Adbullah",
+      "product": "Passpor Onlaine",
+      "qty": 1,
+      "price": 310,
+      "total": 310
+    },
+    {
+      "id": "INV-939506",
+      "date": "2026-11-22",
+      "time": "৭:৩৭:১৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Matador Pen Hi- School",
+      "qty": 2,
+      "price": 5,
+      "total": 10
+    },
+    {
+      "id": "INV-169892",
+      "date": "2026-11-22",
+      "time": "৭:৩৭:০৬ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "pocket' book big",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-725343",
+      "date": "2026-11-22",
+      "time": "৭:০২:২০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 130,
+      "total": 130
+    },
+    {
+      "id": "INV-320963",
+      "date": "2026-11-22",
+      "time": "৭:০২:০১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Petra' colored pencils -large",
+      "qty": 1,
+      "price": 150,
+      "total": 150
+    },
+    {
+      "id": "INV-897535",
+      "date": "2026-11-22",
+      "time": "১২:১৩:৫৮ PM",
+      "customer": "Kamrul",
+      "product": "Photo",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-468414",
+      "date": "2026-11-22",
+      "time": "১১:৪৮:৫২ AM",
+      "customer": "Kamrul",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 80,
+      "total": 80
+    },
+    {
+      "id": "INV-479302",
+      "date": "2026-11-22",
+      "time": "১১:৪৮:৩২ AM",
+      "customer": "Rana",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 170,
+      "total": 170
+    },
+    {
+      "id": "INV-185311",
+      "date": "2026-11-22",
+      "time": "১১:২৪:০৯ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-309194",
+      "date": "2026-11-21",
+      "time": "১১:১৬:৫৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "কয়েল",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-816604",
+      "date": "2026-11-21",
+      "time": "১১:১৬:৪৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "বাংলা+অঙ্ক+ইংরেজি  খাতা",
+      "qty": 3,
+      "price": 33,
+      "total": 99
+    },
+    {
+      "id": "INV-773703",
+      "date": "2026-11-21",
+      "time": "১১:১৪:১১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Robi Sim reples",
+      "qty": 1,
+      "price": 300,
+      "total": 300
+    },
+    {
+      "id": "INV-759744",
+      "date": "2026-11-21",
+      "time": "৯:৫৭:৫৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Studint Fee",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-284086",
+      "date": "2026-11-21",
+      "time": "৯:৫৭:২৬ PM",
+      "customer": "Rayhan Ck",
+      "product": "photocopy",
+      "qty": 20,
+      "price": 3,
+      "total": 60
+    },
+    {
+      "id": "INV-349787",
+      "date": "2026-11-21",
+      "time": "৯:৫৬:৫৬ PM",
+      "customer": "Titu Vai",
+      "product": "photocopy",
+      "qty": 120,
+      "price": 3,
+      "total": 360
+    },
+    {
+      "id": "INV-121662",
+      "date": "2026-11-21",
+      "time": "৯:০৮:২৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Photo",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-656099",
+      "date": "2026-11-21",
+      "time": "৬:৪২:৫৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 75,
+      "total": 75
+    },
+    {
+      "id": "INV-736646",
+      "date": "2026-11-21",
+      "time": "১:৩২:০১ PM",
+      "customer": "Pobitr Mistri",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 70,
+      "total": 70
+    },
+    {
+      "id": "INV-478950",
+      "date": "2026-11-21",
+      "time": "১১:৫৩:০৬ AM",
+      "customer": "Ali Vai",
+      "product": "print",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-891753",
+      "date": "2026-11-21",
+      "time": "১১:১৪:২০ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "print",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-399021",
+      "date": "2026-11-21",
+      "time": "১১:১৪:১১ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Photo",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-342064",
+      "date": "2026-11-20",
+      "time": "৯:২৭:২৩ PM",
+      "customer": "Ibrahim",
+      "product": "Photo",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-505563",
+      "date": "2026-11-20",
+      "time": "৯:২৪:৪১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photo",
+      "qty": 1,
+      "price": 60,
+      "total": 60
+    },
+    {
+      "id": "INV-157980",
+      "date": "2026-11-20",
+      "time": "৯:২৪:৩০ PM",
+      "customer": "Shahin Ck",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 120,
+      "total": 120
+    },
+    {
+      "id": "INV-277545",
+      "date": "2026-11-19",
+      "time": "৮:২৫:০৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Bkash Account",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-132391",
+      "date": "2026-11-19",
+      "time": "১০:৫৭:৩৯ AM",
+      "customer": "Yousuf",
+      "product": "Calculator 4S/8S",
+      "qty": 1,
+      "price": 250,
+      "total": 250
+    },
+    {
+      "id": "INV-213439",
+      "date": "2026-11-18",
+      "time": "১০:১২:০০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "stamp 100,Kastiz 8",
+      "qty": 1,
+      "price": 650,
+      "total": 650
+    },
+    {
+      "id": "INV-205316",
+      "date": "2026-11-18",
+      "time": "৭:০৯:১১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 10,
+      "price": 3,
+      "total": 30
+    },
+    {
+      "id": "INV-840676",
+      "date": "2026-11-18",
+      "time": "১:১২:৪০ PM",
+      "customer": "Suruz Mia",
+      "product": "photocopy",
+      "qty": 54,
+      "price": 3,
+      "total": 162
+    },
+    {
+      "id": "INV-475223",
+      "date": "2026-11-18",
+      "time": "১২:৩৬:০৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy + photo",
+      "qty": 1,
+      "price": 120,
+      "total": 120
+    },
+    {
+      "id": "INV-851935",
+      "date": "2026-11-17",
+      "time": "১০:৫৯:৫৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "pen print",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-988391",
+      "date": "2026-11-17",
+      "time": "৯:৩৯:৫৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "A4 paper",
+      "qty": 2,
+      "price": 30,
+      "total": 60
+    },
+    {
+      "id": "INV-847634",
+      "date": "2026-11-17",
+      "time": "৯:৩৭:৫৫ PM",
+      "customer": "Joynal",
+      "product": "Car Print",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-713966",
+      "date": "2026-11-17",
+      "time": "৯:১৯:০২ PM",
+      "customer": "বিল্লাল ভাই সিকে",
+      "product": "প্রিন্ট",
+      "qty": 8,
+      "price": 5,
+      "total": 40
+    },
+    {
+      "id": "INV-474473",
+      "date": "2026-11-17",
+      "time": "৮:৩৯:৫২ PM",
+      "customer": "Hafiz",
+      "product": "Photo+Copy",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-403721",
+      "date": "2026-11-17",
+      "time": "৭:১৬:২১ PM",
+      "customer": "Payel",
+      "product": "print",
+      "qty": 4,
+      "price": 10,
+      "total": 40
+    },
+    {
+      "id": "INV-555018",
+      "date": "2026-11-17",
+      "time": "৭:১৫:৫৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Superflu",
+      "qty": 1,
+      "price": 20,
+      "total": 20
+    },
+    {
+      "id": "INV-949464",
+      "date": "2026-11-17",
+      "time": "৬:৫৫:২৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "stikar",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-299868",
+      "date": "2026-11-17",
+      "time": "১:৫৩:০৯ PM",
+      "customer": "Nasima",
+      "product": "photocopy +Photo",
+      "qty": 1,
+      "price": 100,
+      "total": 100
+    },
+    {
+      "id": "INV-239189",
+      "date": "2026-11-17",
+      "time": "১:০৪:১০ PM",
+      "customer": "Milon",
+      "product": "photocopy +Photo",
+      "qty": 1,
+      "price": 90,
+      "total": 90
+    },
+    {
+      "id": "INV-333589",
+      "date": "2026-11-17",
+      "time": "১২:৪৫:৪৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "print",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-605208",
+      "date": "2026-11-17",
+      "time": "১২:৪৫:১৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "stikar",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-115289",
+      "date": "2026-11-17",
+      "time": "১১:৪৮:৩২ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photocopy",
+      "qty": 1,
+      "price": 33,
+      "total": 33
+    },
+    {
+      "id": "INV-795497",
+      "date": "2026-11-17",
+      "time": "১১:৪৮:১৫ AM",
+      "customer": "Rayhan Ck",
+      "product": "photocopy",
+      "qty": 34,
+      "price": 3,
+      "total": 102
+    },
+    {
+      "id": "INV-406997",
+      "date": "2026-11-16",
+      "time": "৯:০০:৫৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Sikar +Car",
+      "qty": 1,
+      "price": 50,
+      "total": 50
+    },
+    {
+      "id": "INV-534883",
+      "date": "2026-11-16",
+      "time": "৭:৫২:২৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Studio Work",
+      "qty": 1,
+      "price": 330,
+      "total": 330
+    },
+    {
+      "id": "INV-705869",
+      "date": "2026-11-16",
+      "time": "১:০২:০০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Slaim",
+      "qty": 3,
+      "price": 20,
+      "total": 60
+    },
+    {
+      "id": "INV-476998",
+      "date": "2026-11-16",
+      "time": "১২:৫১:২২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "stikar",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-920545",
+      "date": "2026-11-16",
+      "time": "১১:৫৪:০০ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Plastic rulers-6-inch",
+      "qty": 2,
+      "price": 15,
+      "total": 30
+    },
+    {
+      "id": "INV-157867",
+      "date": "2026-11-16",
+      "time": "১১:৫৩:৩৭ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Magic Book",
+      "qty": 2,
+      "price": 200,
+      "total": 400
+    },
+    {
+      "id": "INV-526689",
+      "date": "2026-11-16",
+      "time": "১০:৫৮:৩০ AM",
+      "customer": "সোহেল ময়মন্সিং",
+      "product": "স্টুডিও কাজ",
+      "qty": 1,
+      "price": 100,
+      "total": 100
+    },
+    {
+      "id": "INV-469354",
+      "date": "2026-11-15",
+      "time": "৯:২২:৩৬ PM",
+      "customer": "উজ্জ্বল",
+      "product": "টেলিটক সিম",
+      "qty": 1,
+      "price": 390,
+      "total": 390
+    },
+    {
+      "id": "INV-911123",
+      "date": "2026-11-15",
+      "time": "৮:৫৮:৫৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "দিস্তা খাতা+কলম+ পেণছীল",
+      "qty": 1,
+      "price": 55,
+      "total": 55
+    },
+    {
+      "id": "INV-762742",
+      "date": "2026-11-15",
+      "time": "৮:৫৭:৪৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "photo copy+Compos",
+      "qty": 1,
+      "price": 110,
+      "total": 110
+    },
+    {
+      "id": "INV-557932",
+      "date": "2026-11-15",
+      "time": "৮:৫৭:২৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "ফটো",
+      "qty": 1,
+      "price": 40,
+      "total": 40
+    },
+    {
+      "id": "INV-863901",
+      "date": "2026-11-15",
+      "time": "৭:৩৩:৫৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "খাজনা+ আবেদন",
+      "qty": 2,
+      "price": 270,
+      "total": 540
+    },
+    {
+      "id": "INV-642011",
+      "date": "2026-11-15",
+      "time": "৭:৩৩:১৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "খাজনা+ আবেদন",
+      "qty": 1,
+      "price": 160,
+      "total": 160
+    },
+    {
+      "id": "INV-121549",
+      "date": "2026-11-15",
+      "time": "৭:২৪:০৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Jali Bag",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-364331",
+      "date": "2026-11-15",
+      "time": "৭:২৩:৪৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Pen",
+      "qty": 1,
+      "price": 10,
+      "total": 10
+    },
+    {
+      "id": "INV-347662",
+      "date": "2026-11-15",
+      "time": "৭:২৩:৩৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Pink Holder",
+      "qty": 1,
+      "price": 190,
+      "total": 190
+    },
+    {
+      "id": "INV-454619",
+      "date": "2026-11-15",
+      "time": "৭:২৩:১১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "Ruber Scal",
+      "qty": 1,
+      "price": 30,
+      "total": 30
+    },
+    {
+      "id": "INV-770211",
+      "date": "2026-11-15",
+      "time": "৭:২২:৫২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "product": "গনিত খাতা ৩৫",
+      "qty": 1,
+      "price": 35,
+      "total": 35
+    }
+  ],
+  "purchases": [
+    {
+      "id": "PUR-1796198213908",
+      "date": "2026-12-02",
+      "time": "১:৫৬:৫৩ PM",
+      "product": "Bl Sim 400",
+      "category": "SIM",
+      "supplier": "Banglalink",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "total": 300
+    },
+    {
+      "id": "PUR-1796198186659",
+      "date": "2026-12-02",
+      "time": "১:৫৬:২৬ PM",
+      "product": "Bl Sim 250",
+      "category": "SIM",
+      "supplier": "Banglalink",
+      "qty": 1,
+      "buyPrice": 180,
+      "sellPrice": 250,
+      "total": 180
+    },
+    {
+      "id": "PUR-1796198116756",
+      "date": "2026-12-02",
+      "time": "১:৫৫:১৬ PM",
+      "product": "Bl sim kit",
+      "category": "SIM",
+      "supplier": "Banglalink",
+      "qty": 5,
+      "buyPrice": 141,
+      "sellPrice": 250,
+      "total": 705
+    },
+    {
+      "id": "PUR-1796198061830",
+      "date": "2026-12-02",
+      "time": "১:৫৪:২১ PM",
+      "product": "Good Luck Rabbit Sharpener",
+      "category": "Stationery",
+      "supplier": "RFL",
+      "qty": 18,
+      "buyPrice": 10,
+      "sellPrice": 15,
+      "total": 180
+    },
+    {
+      "id": "PUR-1796197958815",
+      "date": "2026-12-02",
+      "time": "১:৫২:৩৮ PM",
+      "product": "Marker Pen Small CD/DVD",
+      "category": "Stationery",
+      "supplier": "RFL",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "total": 240
+    },
+    {
+      "id": "PUR-1796197564882",
+      "date": "2026-12-02",
+      "time": "১:৪৬:০৪ PM",
+      "product": "Good Luck Rraser Haney Bee",
+      "category": "Stationery",
+      "supplier": "RFL",
+      "qty": 40,
+      "buyPrice": 6,
+      "sellPrice": 10,
+      "total": 240
+    },
+    {
+      "id": "PUR-1796135247804",
+      "date": "2026-12-01",
+      "time": "৮:২৭:২৭ PM",
+      "product": "Print",
+      "category": "service",
+      "supplier": "StudioCK",
+      "qty": 100,
+      "buyPrice": 5,
+      "sellPrice": 10,
+      "total": 500
+    },
+    {
+      "id": "PUR-1796128754440",
+      "date": "2026-11-01",
+      "time": "৬:৩৯:১৪ PM",
+      "product": "Fresh Spark Pen",
+      "category": "Stationery",
+      "supplier": "Tazin Laibarry",
+      "qty": 48,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "total": 336
+    },
+    {
+      "id": "PUR-1796111573719",
+      "date": "2026-12-01",
+      "time": "১:৫২:৫৩ PM",
+      "product": "Hamid Super Coil",
+      "category": "Mosquito Coil",
+      "supplier": "Hamid",
+      "qty": 6,
+      "buyPrice": 50,
+      "sellPrice": 56,
+      "total": 300
+    },
+    {
+      "id": "PUR-1796106800136",
+      "date": "2026-12-01",
+      "time": "১২:৩৩:২০ PM",
+      "product": "NID Photocopy Combo 3",
+      "category": "Photocopy",
+      "supplier": "StudioCK",
+      "qty": 1000,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "total": 7000
+    },
+    {
+      "id": "PUR-1796106617090",
+      "date": "2026-12-01",
+      "time": "১২:৩০:১৭ PM",
+      "product": "NID Print",
+      "category": "Online",
+      "supplier": "StudioCK",
+      "qty": 1,
+      "buyPrice": 150,
+      "sellPrice": 200,
+      "total": 150
+    },
+    {
+      "id": "PUR-1796053009230",
+      "date": "2026-11-30",
+      "time": "৯:৩৬:৪৯ PM",
+      "product": "Good Luck Sharpener (Big)",
+      "supplier": "Tazin Laibarry",
+      "qty": 30,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "total": 210
+    },
+    {
+      "id": "PUR-1796052896889",
+      "date": "2026-11-30",
+      "time": "৯:৩৪:৫৬ PM",
+      "product": "Good Luck Rraser  (Big)",
+      "supplier": "Tazin Laibarry",
+      "qty": 15,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "total": 105
+    },
+    {
+      "id": "PUR-1796052262866",
+      "date": "2026-11-30",
+      "time": "৯:২৪:২২ PM",
+      "product": "Good Luck Pencil 2B",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "total": 96
+    },
+    {
+      "id": "PUR-1796051241597",
+      "date": "2026-11-30",
+      "time": "৯:০৭:২১ PM",
+      "product": "slime mold",
+      "supplier": "Tazin Laibarry",
+      "qty": 24,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "total": 192
+    },
+    {
+      "id": "PUR-1796024099849",
+      "date": "2026-11-30",
+      "time": "১:৩৪:৫৯ PM",
+      "product": "Teletalk sim Kit",
+      "supplier": "Teletalk",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "total": 300
+    },
+    {
+      "id": "PUR-1796024082187",
+      "date": "2026-11-30",
+      "time": "১:৩৪:৪২ PM",
+      "product": "Teletalk sim",
+      "supplier": "Teletalk",
+      "qty": 10,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "total": 1500
+    },
+    {
+      "id": "PUR-1796024055955",
+      "date": "2026-11-30",
+      "time": "১:৩৪:১৫ PM",
+      "product": "Gp sim Kit",
+      "supplier": "GP",
+      "qty": 5,
+      "buyPrice": 291,
+      "sellPrice": 400,
+      "total": 1455
+    },
+    {
+      "id": "PUR-1796023893947",
+      "date": "2026-11-30",
+      "time": "১:৩১:৩৩ PM",
+      "product": "Photocopy",
+      "supplier": "StudioCK",
+      "qty": 1000,
+      "buyPrice": 2.5,
+      "sellPrice": 3,
+      "total": 2500
+    },
+    {
+      "id": "PUR-1795953808275",
+      "date": "2026-11-29",
+      "time": "৬:০৩:২৮ PM",
+      "product": "Dista Khata",
+      "supplier": "Tazin Laibarry",
+      "qty": 5,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "total": 125
+    },
+    {
+      "id": "PUR-1795929569520",
+      "date": "2026-11-29",
+      "time": "১১:১৯:২৯ AM",
+      "product": "Robi Minute Card 30",
+      "supplier": "Airtel",
+      "qty": 30,
+      "buyPrice": 28.42,
+      "sellPrice": 30,
+      "total": 852.6
+    },
+    {
+      "id": "PUR-1795929512185",
+      "date": "2026-11-29",
+      "time": "১১:১৮:৩২ AM",
+      "product": "Airtel Minute Card 20",
+      "supplier": "Airtel",
+      "qty": 60,
+      "buyPrice": 18.81,
+      "sellPrice": 20,
+      "total": 1128.6
+    },
+    {
+      "id": "PUR-1795871173733",
+      "date": "2026-11-01",
+      "time": "৭:০৬:১৩ PM",
+      "product": "Teletalk sim",
+      "supplier": "Teletalk",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "total": 300
+    },
+    {
+      "id": "PUR-1795849600573",
+      "date": "2026-11-01",
+      "time": "১:০৬:৪০ PM",
+      "product": "Bl sim kit",
+      "supplier": "BL",
+      "qty": 3,
+      "buyPrice": 200,
+      "sellPrice": 300,
+      "total": 600
+    },
+    {
+      "id": "PUR-1795849571342",
+      "date": "2026-11-01",
+      "time": "১:০৬:১১ PM",
+      "product": "Bl Sim 250",
+      "supplier": "BL",
+      "qty": 2,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "total": 300
+    },
+    {
+      "id": "PUR-1795849525893",
+      "date": "2026-11-01",
+      "time": "১:০৫:২৫ PM",
+      "product": "Bl Gold 400",
+      "supplier": "BL",
+      "qty": 2,
+      "buyPrice": 307,
+      "sellPrice": 400,
+      "total": 614
+    },
+    {
+      "id": "PUR-1795842683741",
+      "date": "2026-11-28",
+      "time": "১১:১১:২৩ AM",
+      "product": "Banglalink Minet 30",
+      "supplier": "BL",
+      "qty": 30,
+      "buyPrice": 28.32,
+      "sellPrice": 30,
+      "total": 849.6
+    },
+    {
+      "id": "PUR-1795789888701",
+      "date": "2026-11-27",
+      "time": "৮:৩১:২৮ PM",
+      "product": "Robi SIm",
+      "supplier": "Airtel",
+      "qty": 5,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "total": 750
+    },
+    {
+      "id": "PUR-1795789859939",
+      "date": "2026-11-27",
+      "time": "৮:৩০:৫৯ PM",
+      "product": "Robi SIm Kit",
+      "supplier": "Airtel",
+      "qty": 13,
+      "buyPrice": 150,
+      "sellPrice": 300,
+      "total": 1950
+    },
+    {
+      "id": "PUR-1795789762903",
+      "date": "2026-11-27",
+      "time": "৮:২৯:২২ PM",
+      "product": "Cirkle SIm",
+      "supplier": "Airtel",
+      "qty": 5,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "total": 750
+    },
+    {
+      "id": "PUR-1795789534065",
+      "date": "2026-11-01",
+      "time": "৮:২৫:৩৪ PM",
+      "product": "Cirkle SIm Kit",
+      "supplier": "Airtel",
+      "qty": 14,
+      "buyPrice": 150,
+      "sellPrice": 300,
+      "total": 2100
+    },
+    {
+      "id": "PUR-1795675416337",
+      "date": "2026-11-26",
+      "time": "১২:৪৩:৩৬ PM",
+      "product": "Passport Photo  4ch",
+      "supplier": "Hasan sas",
+      "qty": 100,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "total": 4000
+    },
+    {
+      "id": "PUR-1795614155916",
+      "date": "2026-11-01",
+      "time": "৭:৪২:৩৫ PM",
+      "product": "Super Glue",
+      "supplier": "MIX",
+      "qty": 3,
+      "buyPrice": 12,
+      "sellPrice": 20,
+      "total": 36
+    },
+    {
+      "id": "PUR-1795603721252",
+      "date": "2026-11-25",
+      "time": "৪:৪৮:৪১ PM",
+      "product": "Stapler pin Kangaro",
+      "supplier": "RFL",
+      "qty": 20,
+      "buyPrice": 21,
+      "sellPrice": 30,
+      "total": 420
+    },
+    {
+      "id": "PUR-1795603556717",
+      "date": "2026-11-25",
+      "time": "৪:৪৫:৫৬ PM",
+      "product": "High Lighter Good Luck",
+      "supplier": "RFL",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "total": 240
+    },
+    {
+      "id": "PUR-1795603488480",
+      "date": "2026-11-25",
+      "time": "৪:৪৪:৪৮ PM",
+      "product": "High Lighter Civirs",
+      "supplier": "RFL",
+      "qty": 24,
+      "buyPrice": 20,
+      "sellPrice": 35,
+      "total": 480
+    },
+    {
+      "id": "PUR-1795535524130",
+      "date": "2026-11-01",
+      "time": "৯:৫২:০৪ PM",
+      "product": "Gp Recharg Card 20",
+      "supplier": "GP",
+      "qty": 8,
+      "buyPrice": 20,
+      "sellPrice": 20,
+      "total": 160
+    },
+    {
+      "id": "PUR-1795535495642",
+      "date": "2026-11-01",
+      "time": "৯:৫১:৩৫ PM",
+      "product": "Banglalink Minet 30",
+      "supplier": "BL",
+      "qty": 5,
+      "buyPrice": 28,
+      "sellPrice": 30,
+      "total": 140
+    },
+    {
+      "id": "PUR-1795535435426",
+      "date": "2026-11-01",
+      "time": "৯:৫০:৩৫ PM",
+      "product": "Robi MB Card 40",
+      "supplier": "Airtel",
+      "qty": 27,
+      "buyPrice": 38,
+      "sellPrice": 40,
+      "total": 1026
+    },
+    {
+      "id": "PUR-1795535387123",
+      "date": "2026-11-01",
+      "time": "৯:৪৯:৪৭ PM",
+      "product": "Robi Minute Card 30",
+      "supplier": "Robi",
+      "qty": 22,
+      "buyPrice": 28,
+      "sellPrice": 30,
+      "total": 616
+    },
+    {
+      "id": "PUR-1795535326804",
+      "date": "2026-11-01",
+      "time": "৯:৪৮:৪৬ PM",
+      "product": "Airtel MB Card 30",
+      "supplier": "Airtel",
+      "qty": 15,
+      "buyPrice": 28,
+      "sellPrice": 30,
+      "total": 420
+    },
+    {
+      "id": "PUR-1795535283772",
+      "date": "2026-11-01",
+      "time": "৯:৪৮:০৩ PM",
+      "product": "Airtel Minute Card 20",
+      "supplier": "Airtel",
+      "qty": 15,
+      "buyPrice": 18.5,
+      "sellPrice": 20,
+      "total": 277.5
+    },
+    {
+      "id": "PUR-1795535026829",
+      "date": "2026-11-01",
+      "time": "৯:৪৩:৪৬ PM",
+      "product": "BL MD Card 50",
+      "supplier": "BL",
+      "qty": 19,
+      "buyPrice": 48,
+      "sellPrice": 50,
+      "total": 912
+    },
+    {
+      "id": "PUR-1795516624267",
+      "date": "2026-11-24",
+      "time": "৪:৩৭:০৪ PM",
+      "product": "Ampara",
+      "supplier": "Tazin Laibarry",
+      "qty": 22,
+      "buyPrice": 15,
+      "sellPrice": 30,
+      "total": 330
+    },
+    {
+      "id": "PUR-1795505760254",
+      "date": "2026-11-24",
+      "time": "১:৩৬:০০ PM",
+      "product": "GP Skitto Sim Kit",
+      "supplier": "GP",
+      "qty": 1,
+      "buyPrice": 299,
+      "sellPrice": 400,
+      "total": 299
+    },
+    {
+      "id": "PUR-1795505717935",
+      "date": "2026-11-24",
+      "time": "১:৩৫:১৭ PM",
+      "product": "GP Skitto Sim",
+      "supplier": "GP",
+      "qty": 3,
+      "buyPrice": 199,
+      "sellPrice": 250,
+      "total": 597
+    },
+    {
+      "id": "PUR-1795505131521",
+      "date": "2026-11-24",
+      "time": "১:২৫:৩১ PM",
+      "product": "photo paper glossy a4",
+      "supplier": "Tazin Laibarry",
+      "qty": 7,
+      "buyPrice": 90,
+      "sellPrice": 1,
+      "total": 630
+    },
+    {
+      "id": "PUR-1795504828554",
+      "date": "2026-11-24",
+      "time": "১:২০:২৮ PM",
+      "product": "Adorsho Lipi",
+      "supplier": "Tazin Laibarry",
+      "qty": 15,
+      "buyPrice": 30,
+      "sellPrice": 40,
+      "total": 450
+    },
+    {
+      "id": "PUR-1795504655420",
+      "date": "2026-11-24",
+      "time": "১:১৭:৩৫ PM",
+      "product": "Good Luck Rraser Jar (Small)",
+      "supplier": "RFL",
+      "qty": 36,
+      "buyPrice": 4,
+      "sellPrice": 5,
+      "total": 144
+    },
+    {
+      "id": "PUR-1795504506427",
+      "date": "2026-11-24",
+      "time": "১:১৫:০৬ PM",
+      "product": "Fresh English khata 32",
+      "supplier": "Fresh",
+      "qty": 20,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "total": 500
+    },
+    {
+      "id": "PUR-1795504461909",
+      "date": "2026-11-24",
+      "time": "১:১৪:২১ PM",
+      "product": "Fresh Math khata 32",
+      "supplier": "Fresh",
+      "qty": 5,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "total": 125
+    },
+    {
+      "id": "PUR-1795504328966",
+      "date": "2026-11-24",
+      "time": "১:১২:০৮ PM",
+      "product": "Fresh Bangla khata 32",
+      "supplier": "Fresh",
+      "qty": 25,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "total": 625
+    },
+    {
+      "id": "PUR-1795503610397",
+      "date": "2026-11-24",
+      "time": "১:০০:১০ PM",
+      "product": "Fresh Math khata 55",
+      "supplier": "Fresh",
+      "qty": 21,
+      "buyPrice": 48,
+      "sellPrice": 55,
+      "total": 1008
+    },
+    {
+      "id": "PUR-1795503573134",
+      "date": "2026-11-24",
+      "time": "১২:৫৯:৩৩ PM",
+      "product": "Fresh Math khata 65",
+      "supplier": "Fresh",
+      "qty": 4,
+      "buyPrice": 58,
+      "sellPrice": 65,
+      "total": 232
+    },
+    {
+      "id": "PUR-1795503519782",
+      "date": "2026-11-24",
+      "time": "১২:৫৮:৩৯ PM",
+      "product": "Fresh English khata 35",
+      "supplier": "Fresh",
+      "qty": 34,
+      "buyPrice": 27,
+      "sellPrice": 35,
+      "total": 918
+    },
+    {
+      "id": "PUR-1795503484228",
+      "date": "2026-11-24",
+      "time": "১২:৫৮:০৪ PM",
+      "product": "Fresh Math khata 35",
+      "supplier": "Fresh",
+      "qty": 57,
+      "buyPrice": 27,
+      "sellPrice": 35,
+      "total": 1539
+    },
+    {
+      "id": "PUR-1795503389732",
+      "date": "2026-11-24",
+      "time": "১২:৫৬:২৯ PM",
+      "product": "Fresh Bangla khata 35",
+      "supplier": "fresh",
+      "qty": 53,
+      "buyPrice": 27,
+      "sellPrice": 35,
+      "total": 1431
+    },
+    {
+      "id": "PUR-1795502919870",
+      "date": "2026-11-24",
+      "time": "১২:৪৮:৩৯ PM",
+      "product": "GP MB Card 50",
+      "supplier": "GP",
+      "qty": 20,
+      "buyPrice": 48,
+      "sellPrice": 50,
+      "total": 960
+    },
+    {
+      "id": "PUR-1795449262064",
+      "date": "2026-11-23",
+      "time": "৯:৫৪:২২ PM",
+      "product": "Car",
+      "supplier": "New Modina Store",
+      "qty": 4,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "total": 80
+    },
+    {
+      "id": "PUR-1795448940800",
+      "date": "2026-11-23",
+      "time": "৯:৪৯:০০ PM",
+      "product": "Racket Bat 288",
+      "supplier": "New Modina Store",
+      "qty": 2,
+      "buyPrice": 260,
+      "sellPrice": 400,
+      "total": 520
+    },
+    {
+      "id": "PUR-1795448892809",
+      "date": "2026-11-23",
+      "time": "৯:৪৮:১২ PM",
+      "product": "Racket Bat 103",
+      "supplier": "New Modina Store",
+      "qty": 2,
+      "buyPrice": 160,
+      "sellPrice": 300,
+      "total": 320
+    },
+    {
+      "id": "PUR-1795446347314",
+      "date": "2026-11-23",
+      "time": "৯:০৫:৪৭ PM",
+      "product": "G-10 Golden Wing",
+      "supplier": "New Modina Store",
+      "qty": 12,
+      "buyPrice": 25,
+      "sellPrice": 40,
+      "total": 300
+    },
+    {
+      "id": "PUR-1795446110074",
+      "date": "2026-11-23",
+      "time": "৯:০১:৫০ PM",
+      "product": "T-10  Cork",
+      "supplier": "New Modina Store",
+      "qty": 12,
+      "buyPrice": 15,
+      "sellPrice": 30,
+      "total": 180
+    },
+    {
+      "id": "PUR-1795445740413",
+      "date": "2026-11-23",
+      "time": "৮:৫৫:৪০ PM",
+      "product": "Smash 500 pro",
+      "supplier": "New Modina Store",
+      "qty": 20,
+      "buyPrice": 13,
+      "sellPrice": 25,
+      "total": 260
+    },
+    {
+      "id": "PUR-1795440755083",
+      "date": "2026-11-23",
+      "time": "৭:৩২:৩৫ PM",
+      "product": "Fresh Pencil Box (Big)",
+      "supplier": "Fresh",
+      "qty": 6,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "total": 240
+    },
+    {
+      "id": "PUR-1795440700890",
+      "date": "2026-11-23",
+      "time": "৭:৩১:৪০ PM",
+      "product": "Good Luck Pencil Box (Small)",
+      "supplier": "RFL",
+      "qty": 4,
+      "buyPrice": 35,
+      "sellPrice": 40,
+      "total": 140
+    },
+    {
+      "id": "PUR-1795440658994",
+      "date": "2026-11-23",
+      "time": "৭:৩০:৫৮ PM",
+      "product": "Good Luck Pencil Box (Big)",
+      "supplier": "RFL",
+      "qty": 5,
+      "buyPrice": 40,
+      "sellPrice": 50,
+      "total": 200
+    },
+    {
+      "id": "PUR-1795417591166",
+      "date": "2026-11-23",
+      "time": "১:০৬:৩১ PM",
+      "product": "Stamp 50",
+      "supplier": "Stamp Kine",
+      "qty": 15,
+      "buyPrice": 55,
+      "sellPrice": 80,
+      "total": 825
+    },
+    {
+      "id": "PUR-1795417465873",
+      "date": "2026-11-23",
+      "time": "১:০৪:২৫ PM",
+      "product": "Stamp 100",
+      "supplier": "Stamp Kine",
+      "qty": 33,
+      "buyPrice": 110,
+      "sellPrice": 140,
+      "total": 3630
+    },
+    {
+      "id": "PUR-1795098133285",
+      "date": "2026-11-19",
+      "time": "৮:২২:১৩ PM",
+      "product": "Tali Khata-3 rim",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 120,
+      "sellPrice": 160,
+      "total": 360
+    },
+    {
+      "id": "PUR-1795098084685",
+      "date": "2026-11-19",
+      "time": "৮:২১:২৪ PM",
+      "product": "Tali Khata-2 rim",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 80,
+      "sellPrice": 120,
+      "total": 240
+    },
+    {
+      "id": "PUR-1795098004430",
+      "date": "2026-11-19",
+      "time": "৮:২০:০৪ PM",
+      "product": "Ananna Sanitary Napkin Heavy Flow",
+      "supplier": "Polash Homio Hall",
+      "qty": 3,
+      "buyPrice": 135,
+      "sellPrice": 180,
+      "total": 405
+    },
+    {
+      "id": "PUR-1795097908557",
+      "date": "2026-11-19",
+      "time": "৮:১৮:২৮ PM",
+      "product": "Ananna Sanitary Napkin",
+      "supplier": "Polash Homeo Hall",
+      "qty": 3,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "total": 120
+    },
+    {
+      "id": "PUR-1795097409584",
+      "date": "2026-11-19",
+      "time": "৮:১০:০৯ PM",
+      "product": "Haooy Nappy Diaper",
+      "supplier": "Polash Homio Hall",
+      "qty": 14,
+      "buyPrice": 82,
+      "sellPrice": 100,
+      "total": 1148
+    },
+    {
+      "id": "PUR-1795096160964",
+      "date": "2026-11-19",
+      "time": "৭:৪৯:২০ PM",
+      "product": "Magic Book",
+      "supplier": "Tazin Laibarry",
+      "qty": 6,
+      "buyPrice": 100,
+      "sellPrice": 200,
+      "total": 600
+    },
+    {
+      "id": "PUR-1795096060828",
+      "date": "2026-11-19",
+      "time": "৭:৪৭:৪০ PM",
+      "product": "Barno Clip Board",
+      "supplier": "Tazin Laibarry",
+      "qty": 6,
+      "buyPrice": 75,
+      "sellPrice": 100,
+      "total": 450
+    },
+    {
+      "id": "PUR-1795095804213",
+      "date": "2026-11-19",
+      "time": "৭:৪৩:২৪ PM",
+      "product": "Deli Clip Board",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 40,
+      "total": 240
+    },
+    {
+      "id": "PUR-1795095606324",
+      "date": "2026-11-19",
+      "time": "৭:৪০:০৬ PM",
+      "product": "Matador Pen Hi- School",
+      "supplier": "Tazin Laibarry",
+      "qty": 144,
+      "buyPrice": 4.2,
+      "sellPrice": 5,
+      "total": 604.8000000000001
+    },
+    {
+      "id": "PUR-1795095499477",
+      "date": "2026-11-19",
+      "time": "৭:৩৮:১৯ PM",
+      "product": "Sonali Rim 50 GSM",
+      "supplier": "Tazin Laibarry",
+      "qty": 2,
+      "buyPrice": 480,
+      "sellPrice": 600,
+      "total": 960
+    },
+    {
+      "id": "PUR-1795095437302",
+      "date": "2026-11-19",
+      "time": "৭:৩৭:১৭ PM",
+      "product": "Red Suta",
+      "supplier": "Tazin Laibarry",
+      "qty": 24,
+      "buyPrice": 3,
+      "sellPrice": 10,
+      "total": 72
+    },
+    {
+      "id": "PUR-1795095381110",
+      "date": "2026-11-19",
+      "time": "৭:৩৬:২১ PM",
+      "product": "Vomra",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 5,
+      "sellPrice": 10,
+      "total": 60
+    },
+    {
+      "id": "PUR-1795094457888",
+      "date": "2026-11-19",
+      "time": "৭:২০:৫৭ PM",
+      "product": "Doms Fusion Pensil",
+      "supplier": "Tazin Laibarry",
+      "qty": 30,
+      "buyPrice": 8,
+      "sellPrice": 20,
+      "total": 240
+    },
+    {
+      "id": "PUR-1795094294096",
+      "date": "2026-11-19",
+      "time": "৭:১৮:১৪ PM",
+      "product": "Petra Pencil Black",
+      "supplier": "Tazin Laibarry",
+      "qty": 24,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "total": 168
+    },
+    {
+      "id": "PUR-1795094238938",
+      "date": "2026-11-19",
+      "time": "৭:১৭:১৮ PM",
+      "product": "Matador Pencil Smoothy",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 7,
+      "sellPrice": 15,
+      "total": 84
+    },
+    {
+      "id": "PUR-1795094113682",
+      "date": "2026-11-19",
+      "time": "৭:১৫:১৩ PM",
+      "product": "Matador Pencil  I Teen",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "total": 96
+    },
+    {
+      "id": "PUR-1795094014570",
+      "date": "2026-11-19",
+      "time": "৭:১৩:৩৪ PM",
+      "product": "Gam Tep 100m",
+      "supplier": "Tazin Laibarry",
+      "qty": 5,
+      "buyPrice": 55,
+      "sellPrice": 70,
+      "total": 275
+    },
+    {
+      "id": "PUR-1795093984577",
+      "date": "2026-11-19",
+      "time": "৭:১৩:০৪ PM",
+      "product": "Gam Tep 50m",
+      "supplier": "সাধারণ সাপ্লায়ার",
+      "qty": 5,
+      "buyPrice": 30,
+      "sellPrice": 40,
+      "total": 150
+    },
+    {
+      "id": "PUR-1795093962602",
+      "date": "2026-11-19",
+      "time": "৭:১২:৪২ PM",
+      "product": "Gam Tep 30m",
+      "supplier": "Tazin Laibarry",
+      "qty": 5,
+      "buyPrice": 22,
+      "sellPrice": 30,
+      "total": 110
+    },
+    {
+      "id": "PUR-1795092938445",
+      "date": "2026-11-19",
+      "time": "৬:৫৫:৩৮ PM",
+      "product": "Orbit Blue Pen",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 4.5,
+      "sellPrice": 5,
+      "total": 54
+    },
+    {
+      "id": "PUR-1795092764623",
+      "date": "2026-11-19",
+      "time": "৬:৫২:৪৪ PM",
+      "product": "Orbit Red Pen",
+      "supplier": "Tazin Laibarry",
+      "qty": 36,
+      "buyPrice": 4.2,
+      "sellPrice": 5,
+      "total": 151.20000000000002
+    },
+    {
+      "id": "PUR-1795092631079",
+      "date": "2026-11-19",
+      "time": "৬:৫০:৩১ PM",
+      "product": "Doms Jamiti Box Comour",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 115,
+      "sellPrice": 165,
+      "total": 345
+    },
+    {
+      "id": "PUR-1795092598750",
+      "date": "2026-11-19",
+      "time": "৬:৪৯:৫৮ PM",
+      "product": "Doms Jamiti Box Black",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 140,
+      "sellPrice": 200,
+      "total": 420
+    },
+    {
+      "id": "PUR-1795090841411",
+      "date": "2026-11-19",
+      "time": "৬:২০:৪১ PM",
+      "product": "Plastic rulers-6-inch",
+      "supplier": "Tazin Laibarry",
+      "qty": 20,
+      "buyPrice": 5,
+      "sellPrice": 10,
+      "total": 100
+    },
+    {
+      "id": "PUR-1795090688148",
+      "date": "2026-11-19",
+      "time": "৬:১৮:০৮ PM",
+      "product": "Exam Fill Metador",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 150,
+      "sellPrice": 200,
+      "total": 1800
+    },
+    {
+      "id": "PUR-1794986037234",
+      "date": "2026-11-18",
+      "time": "১:১৩:৫৭ PM",
+      "product": "Gp sim",
+      "supplier": "GP",
+      "qty": 1,
+      "buyPrice": 199,
+      "sellPrice": 250,
+      "total": 199
+    },
+    {
+      "id": "PUR-1794986013211",
+      "date": "2026-11-18",
+      "time": "১:১৩:৩৩ PM",
+      "product": "Gp sim Gold",
+      "supplier": "GP",
+      "qty": 2,
+      "buyPrice": 309,
+      "sellPrice": 400,
+      "total": 618
+    },
+    {
+      "id": "PUR-1794837401388",
+      "date": "2026-11-16",
+      "time": "৭:৫৬:৪১ PM",
+      "product": "Banglalink Minet 40",
+      "supplier": "BL",
+      "qty": 30,
+      "buyPrice": 38.1,
+      "sellPrice": 40,
+      "total": 1143
+    },
+    {
+      "id": "PUR-1794808706697",
+      "date": "2026-11-16",
+      "time": "১১:৫৮:২৬ AM",
+      "product": "LCD Tablet 8 inc",
+      "supplier": "Tazin Laibarry",
+      "qty": 4,
+      "buyPrice": 90,
+      "sellPrice": 150,
+      "total": 360
+    },
+    {
+      "id": "PUR-1794808687185",
+      "date": "2026-11-16",
+      "time": "১১:৫৮:০৭ AM",
+      "product": "LCD Tablet 12 inc",
+      "supplier": "Tazin Laibarry",
+      "qty": 2,
+      "buyPrice": 160,
+      "sellPrice": 250,
+      "total": 320
+    },
+    {
+      "id": "PUR-1794808651344",
+      "date": "2026-11-16",
+      "time": "১১:৫৭:৩১ AM",
+      "product": "LCD Tablet 10\"",
+      "supplier": "Tazin Laibarry",
+      "qty": 2,
+      "buyPrice": 150,
+      "sellPrice": 200,
+      "total": 300
+    },
+    {
+      "id": "PUR-1794808605538",
+      "date": "2026-11-16",
+      "time": "১১:৫৬:৪৫ AM",
+      "product": "Stapler 306 Mundet",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 110,
+      "sellPrice": 180,
+      "total": 330
+    },
+    {
+      "id": "PUR-1794808563410",
+      "date": "2026-11-16",
+      "time": "১১:৫৬:০৩ AM",
+      "product": "Stapler 229/078",
+      "supplier": "Tazin Laibarry",
+      "qty": 6,
+      "buyPrice": 75,
+      "sellPrice": 150,
+      "total": 450
+    },
+    {
+      "id": "PUR-1794808530546",
+      "date": "2026-11-16",
+      "time": "১১:৫৫:৩০ AM",
+      "product": "Tempera Paints Water Colour",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 23,
+      "sellPrice": 40,
+      "total": 276
+    },
+    {
+      "id": "PUR-1794808484498",
+      "date": "2026-11-16",
+      "time": "১১:৫৪:৪৪ AM",
+      "product": "Calculator 4S/8S",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 210,
+      "sellPrice": 280,
+      "total": 630
+    },
+    {
+      "id": "PUR-1794808382665",
+      "date": "2026-11-16",
+      "time": "১১:৫৩:০২ AM",
+      "product": "Magic Book",
+      "supplier": "Tazin Laibarry",
+      "qty": 2,
+      "buyPrice": 110,
+      "sellPrice": 200,
+      "total": 220
+    },
+    {
+      "id": "PUR-1794808245083",
+      "date": "2026-11-16",
+      "time": "১১:৫০:৪৫ AM",
+      "product": "C3 wooden colored pencils (Small)",
+      "supplier": "Tazin Laibarry",
+      "qty": 10,
+      "buyPrice": 25,
+      "sellPrice": 40,
+      "total": 250
+    },
+    {
+      "id": "PUR-1794808211283",
+      "date": "2026-11-16",
+      "time": "১১:৫০:১১ AM",
+      "product": "C3 wooden colored pencils (large)",
+      "supplier": "Tazin Laibarry",
+      "qty": 10,
+      "buyPrice": 50,
+      "sellPrice": 100,
+      "total": 500
+    },
+    {
+      "id": "PUR-1794808168309",
+      "date": "2026-11-16",
+      "time": "১১:৪৯:২৮ AM",
+      "product": "Doms' wooden Colour pencils (small)",
+      "supplier": "Tazin Laibarry",
+      "qty": 10,
+      "buyPrice": 35,
+      "sellPrice": 60,
+      "total": 350
+    },
+    {
+      "id": "PUR-1794808121660",
+      "date": "2026-11-16",
+      "time": "১১:৪৮:৪১ AM",
+      "product": "Petra' colored pencils -large",
+      "supplier": "Tazin Laibarry",
+      "qty": 6,
+      "buyPrice": 105,
+      "sellPrice": 150,
+      "total": 630
+    },
+    {
+      "id": "PUR-1794808047627",
+      "date": "2026-11-16",
+      "time": "১১:৪৭:২৭ AM",
+      "product": "Mini Jali' (mesh) nets",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 15,
+      "sellPrice": 30,
+      "total": 180
+    },
+    {
+      "id": "PUR-1794807986501",
+      "date": "2026-11-16",
+      "time": "১১:৪৬:২৬ AM",
+      "product": "Chada Plastik",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 6.67,
+      "sellPrice": 15,
+      "total": 80.03999999999999
+    },
+    {
+      "id": "PUR-1794807761788",
+      "date": "2026-11-16",
+      "time": "১১:৪২:৪১ AM",
+      "product": "Steel rulers-12-inch",
+      "supplier": "XYZ",
+      "qty": 12,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "total": 480
+    },
+    {
+      "id": "PUR-1794807701020",
+      "date": "2026-11-16",
+      "time": "১১:৪১:৪১ AM",
+      "product": "Ruber rulers-12-inch",
+      "supplier": "XYZ",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "total": 240
+    },
+    {
+      "id": "PUR-1794807665213",
+      "date": "2026-11-16",
+      "time": "১১:৪১:০৫ AM",
+      "product": "Plastic rulers-12-inch",
+      "supplier": "Fresh Company",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "total": 240
+    },
+    {
+      "id": "PUR-1794807627101",
+      "date": "2026-11-16",
+      "time": "১১:৪০:২৭ AM",
+      "product": "Plastic rulers-6-inch",
+      "supplier": "Tazin Laibarry",
+      "qty": 6,
+      "buyPrice": 7.5,
+      "sellPrice": 15,
+      "total": 45
+    },
+    {
+      "id": "PUR-1794807515213",
+      "date": "2026-11-16",
+      "time": "১১:৩৮:৩৫ AM",
+      "product": "Fevicol Ika 20g",
+      "supplier": "Tazin Laibarry",
+      "qty": 10,
+      "buyPrice": 15,
+      "sellPrice": 20,
+      "total": 150
+    },
+    {
+      "id": "PUR-1794807058183",
+      "date": "2026-11-16",
+      "time": "১১:৩০:৫৮ AM",
+      "product": "Note pads-300p",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 110,
+      "sellPrice": 140,
+      "total": 330
+    },
+    {
+      "id": "PUR-1794807010432",
+      "date": "2026-11-16",
+      "time": "১১:৩০:১০ AM",
+      "product": "Rapping paper",
+      "supplier": "Tazin Laibarry",
+      "qty": 100,
+      "buyPrice": 5,
+      "sellPrice": 20,
+      "total": 500
+    },
+    {
+      "id": "PUR-1794806952927",
+      "date": "2026-11-16",
+      "time": "১১:২৯:১২ AM",
+      "product": "pocket' book Small",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 15,
+      "sellPrice": 20,
+      "total": 180
+    },
+    {
+      "id": "PUR-1794806718209",
+      "date": "2026-11-16",
+      "time": "১১:২৫:১৮ AM",
+      "product": "pocket' book big",
+      "supplier": "Tazin Laibarry",
+      "qty": 12,
+      "buyPrice": 8.75,
+      "sellPrice": 15,
+      "total": 105
+    },
+    {
+      "id": "PUR-1794806582817",
+      "date": "2026-11-16",
+      "time": "১১:২৩:০২ AM",
+      "product": "Envelopes 11/5",
+      "supplier": "Tazin Laibarry",
+      "qty": 200,
+      "buyPrice": 1,
+      "sellPrice": 5,
+      "total": 200
+    },
+    {
+      "id": "PUR-1794806524017",
+      "date": "2026-11-16",
+      "time": "১১:২২:০৪ AM",
+      "product": "envelopes (9/14 size)",
+      "supplier": "Tazin Laibarry",
+      "qty": 200,
+      "buyPrice": 2,
+      "sellPrice": 5,
+      "total": 400
+    },
+    {
+      "id": "PUR-1794806459064",
+      "date": "2026-11-16",
+      "time": "১১:২০:৫৯ AM",
+      "product": "ID Card laminating sheets",
+      "supplier": "Tazin Laibarry",
+      "qty": 1,
+      "buyPrice": 250,
+      "sellPrice": 300,
+      "total": 250
+    },
+    {
+      "id": "PUR-1794806410153",
+      "date": "2026-11-16",
+      "time": "১১:২০:১০ AM",
+      "product": "carbon paper (black)",
+      "supplier": "Tazin Laibarry",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "total": 300
+    },
+    {
+      "id": "PUR-1794806353770",
+      "date": "2026-11-16",
+      "time": "১১:১৯:১৩ AM",
+      "product": "Peper tec rim 55 gsm",
+      "supplier": "Tazin Laibarry",
+      "qty": 500,
+      "buyPrice": 1.1,
+      "sellPrice": 1.5,
+      "total": 550
+    },
+    {
+      "id": "PUR-1794806278394",
+      "date": "2026-11-16",
+      "time": "১১:১৭:৫৮ AM",
+      "product": "3R laminating",
+      "supplier": "Tazin Laibarry",
+      "qty": 1,
+      "buyPrice": 180,
+      "sellPrice": 300,
+      "total": 180
+    },
+    {
+      "id": "PUR-1794806235546",
+      "date": "2026-11-16",
+      "time": "১১:১৭:১৫ AM",
+      "product": "4R laminating",
+      "supplier": "Tazin Laibarry",
+      "qty": 1,
+      "buyPrice": 225,
+      "sellPrice": 300,
+      "total": 225
+    },
+    {
+      "id": "PUR-1794806101275",
+      "date": "2026-11-16",
+      "time": "১১:১৫:০১ AM",
+      "product": "Aroma' pens 36",
+      "supplier": "Tazin Laibarry",
+      "qty": 36,
+      "buyPrice": 7.5,
+      "sellPrice": 10,
+      "total": 270
+    },
+    {
+      "id": "PUR-1794806067716",
+      "date": "2026-11-16",
+      "time": "১১:১৪:২৭ AM",
+      "product": "Tali Khata-8 rim",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 320,
+      "sellPrice": 380,
+      "total": 960
+    },
+    {
+      "id": "PUR-1794806024996",
+      "date": "2026-11-16",
+      "time": "১১:১৩:৪৪ AM",
+      "product": "Tali Khata-5 rim",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 200,
+      "sellPrice": 250,
+      "total": 600
+    },
+    {
+      "id": "PUR-1794805956170",
+      "date": "2026-11-16",
+      "time": "১১:১২:৩৬ AM",
+      "product": "Jar 'Idea' pens (48 count)",
+      "supplier": "Tazin Laibarry",
+      "qty": 48,
+      "buyPrice": 7.5,
+      "sellPrice": 10,
+      "total": 360
+    },
+    {
+      "id": "PUR-1794805895940",
+      "date": "2026-11-16",
+      "time": "১১:১১:৩৫ AM",
+      "product": "A4 foil-embellished stickers",
+      "supplier": "Tazin Laibarry",
+      "qty": 1,
+      "buyPrice": 130,
+      "sellPrice": 180,
+      "total": 130
+    },
+    {
+      "id": "PUR-1794805850293",
+      "date": "2026-11-16",
+      "time": "১১:১০:৫০ AM",
+      "product": "Note pads-200p",
+      "supplier": "Tazin Laibarry",
+      "qty": 3,
+      "buyPrice": 90,
+      "sellPrice": 120,
+      "total": 270
+    },
+    {
+      "id": "PUR-1794805378309",
+      "date": "2026-11-16",
+      "time": "১১:০২:৫৮ AM",
+      "product": "Sonali Colour A4 70 gsm",
+      "supplier": "Tazin Laibarry",
+      "qty": 1,
+      "buyPrice": 450,
+      "sellPrice": 520,
+      "total": 450
+    },
+    {
+      "id": "PUR-1794805304701",
+      "date": "2026-11-16",
+      "time": "১১:০১:৪৪ AM",
+      "product": "Sonali A4 80 gsm",
+      "supplier": "Tazin Laibarry",
+      "qty": 5,
+      "buyPrice": 380,
+      "sellPrice": 440,
+      "total": 1900
+    },
+    {
+      "id": "PUR-1794805246423",
+      "date": "2026-11-16",
+      "time": "১১:০০:৪৬ AM",
+      "product": "Sonali LD 70 gsm",
+      "supplier": "Tazin Laibarry",
+      "qty": 7,
+      "buyPrice": 440,
+      "sellPrice": 50,
+      "total": 3080
+    },
+    {
+      "id": "PUR-1794726682197",
+      "date": "2026-11-15",
+      "time": "১:১১:২২ PM",
+      "product": "GP Minute Card 50",
+      "supplier": "GP",
+      "qty": 30,
+      "buyPrice": 47.73,
+      "sellPrice": 50,
+      "total": 1431.8999999999999
+    },
+    {
+      "id": "PUR-1794726602038",
+      "date": "2026-11-15",
+      "time": "১:১০:০২ PM",
+      "product": "Gp sim Kit",
+      "supplier": "GP",
+      "qty": 4,
+      "buyPrice": 291,
+      "sellPrice": 400,
+      "total": 1164
+    },
+    {
+      "id": "PUR-1794722745417",
+      "date": "2026-11-15",
+      "time": "১২:০৫:৪৫ PM",
+      "product": "Sonali A4 70 gsm",
+      "supplier": "Tazin Laibarry",
+      "qty": 11,
+      "buyPrice": 430,
+      "sellPrice": 480,
+      "total": 4730
+    }
+  ],
+  "stock": [
+    {
+      "id": "STK-1794722745418",
+      "name": "Sonali A4 70 gsm",
+      "qty": 8,
+      "buyPrice": 430,
+      "sellPrice": 480,
+      "minStock": 3
+    },
+    {
+      "id": "STK-1794726602043",
+      "name": "Gp sim Kit",
+      "qty": 6,
+      "buyPrice": 291,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794805246424",
+      "name": "Sonali LD 70 gsm",
+      "qty": 6,
+      "buyPrice": 440,
+      "sellPrice": 50,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794805304702",
+      "name": "Sonali A4 80 gsm",
+      "qty": 5,
+      "buyPrice": 380,
+      "sellPrice": 440,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794805378309",
+      "name": "Sonali Colour A4 70 gsm",
+      "qty": 1,
+      "buyPrice": 450,
+      "sellPrice": 520,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794805850293",
+      "name": "Note pads-200p",
+      "qty": 3,
+      "buyPrice": 90,
+      "sellPrice": 120,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794805895940",
+      "name": "A4 foil-embellished stickers",
+      "qty": 1,
+      "buyPrice": 130,
+      "sellPrice": 180,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794805956171",
+      "name": "Jar 'Idea' pens (48 count)",
+      "qty": 48,
+      "buyPrice": 7.5,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806024996",
+      "name": "Tali Khata-5 rim",
+      "qty": 3,
+      "buyPrice": 200,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806067716",
+      "name": "Tali Khata-8 rim",
+      "qty": 3,
+      "buyPrice": 320,
+      "sellPrice": 380,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806101276",
+      "name": "Aroma' pens 36",
+      "qty": 32,
+      "buyPrice": 7.5,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806235546",
+      "name": "4R laminating",
+      "qty": 1,
+      "buyPrice": 225,
+      "sellPrice": 300,
+      "minStock": 1
+    },
+    {
+      "id": "STK-1794806278394",
+      "name": "3R laminating",
+      "qty": 1,
+      "buyPrice": 180,
+      "sellPrice": 300,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806353770",
+      "name": "Peper tec rim 55 gsm",
+      "qty": 500,
+      "buyPrice": 1.1,
+      "sellPrice": 1.5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806410153",
+      "name": "carbon paper (black)",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806459064",
+      "name": "ID Card laminating sheets",
+      "qty": 1,
+      "buyPrice": 250,
+      "sellPrice": 300,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806524017",
+      "name": "envelopes (9/14 size)",
+      "qty": 200,
+      "buyPrice": 2,
+      "sellPrice": 5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806582817",
+      "name": "Envelopes 11/5",
+      "qty": 200,
+      "buyPrice": 1,
+      "sellPrice": 5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806718209",
+      "name": "pocket' book big",
+      "qty": 11,
+      "buyPrice": 8.75,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794806952927",
+      "name": "pocket' book Small",
+      "qty": 12,
+      "buyPrice": 15,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807010432",
+      "name": "Rapping paper",
+      "qty": 100,
+      "buyPrice": 5,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807058183",
+      "name": "Note pads-300p",
+      "qty": 3,
+      "buyPrice": 110,
+      "sellPrice": 140,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807515213",
+      "name": "Fevicol Ika 20g",
+      "qty": 10,
+      "buyPrice": 15,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807627101",
+      "name": "Plastic rulers-6-inch",
+      "qty": 24,
+      "buyPrice": 5,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807665213",
+      "name": "Plastic rulers-12-inch",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807701020",
+      "name": "Ruber rulers-12-inch",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807761788",
+      "name": "Steel rulers-12-inch",
+      "qty": 12,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794807986501",
+      "name": "Chada Plastik",
+      "qty": 12,
+      "buyPrice": 6.67,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808047627",
+      "name": "Mini Jali' (mesh) nets",
+      "qty": 11,
+      "buyPrice": 15,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808121660",
+      "name": "Petra' colored pencils -large",
+      "qty": 4,
+      "buyPrice": 105,
+      "sellPrice": 150,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808211283",
+      "name": "C3 wooden colored pencils (large)",
+      "qty": 10,
+      "buyPrice": 50,
+      "sellPrice": 100,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808245083",
+      "name": "C3 wooden colored pencils (Small)",
+      "qty": 9,
+      "buyPrice": 25,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808382666",
+      "name": "Magic Book",
+      "qty": 5,
+      "buyPrice": 100,
+      "sellPrice": 200,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808484498",
+      "name": "Calculator 4S/8S",
+      "qty": 1,
+      "buyPrice": 210,
+      "sellPrice": 280,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808530546",
+      "name": "Tempera Paints পানি রঙ",
+      "qty": 0,
+      "buyPrice": 23,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808563410",
+      "name": "Stapler 229/078",
+      "qty": 6,
+      "buyPrice": 75,
+      "sellPrice": 150,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808605538",
+      "name": "Stapler 306 Mundet",
+      "qty": 3,
+      "buyPrice": 110,
+      "sellPrice": 180,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808651344",
+      "name": "LCD Tablet 10\"",
+      "qty": 2,
+      "buyPrice": 150,
+      "sellPrice": 200,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808687185",
+      "name": "LCD Tablet 12 inc",
+      "qty": 2,
+      "buyPrice": 160,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794808706697",
+      "name": "LCD Tablet 8 inc",
+      "qty": 4,
+      "buyPrice": 90,
+      "sellPrice": 150,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794837401388",
+      "name": "Banglalink Minet 40",
+      "qty": 11,
+      "buyPrice": 38.1,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794986013211",
+      "name": "Gp sim Gold",
+      "qty": 2,
+      "buyPrice": 309,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1794986037234",
+      "name": "Gp sim",
+      "qty": 5,
+      "buyPrice": 199,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795090688154",
+      "name": "Exam Fill Metador",
+      "qty": 11,
+      "buyPrice": 150,
+      "sellPrice": 200,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795092598751",
+      "name": "Doms Jamiti Box Black",
+      "qty": 3,
+      "buyPrice": 140,
+      "sellPrice": 200,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795092631079",
+      "name": "Doms Jamiti Box Comour",
+      "qty": 3,
+      "buyPrice": 115,
+      "sellPrice": 165,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795092764623",
+      "name": "Orbit Red Pen",
+      "qty": 34,
+      "buyPrice": 4.2,
+      "sellPrice": 5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795092938445",
+      "name": "Orbit Blue Pen",
+      "qty": 10,
+      "buyPrice": 4.5,
+      "sellPrice": 5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795093962602",
+      "name": "Gam Tep 30m",
+      "qty": 5,
+      "buyPrice": 22,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795093984577",
+      "name": "Gam Tep 50m",
+      "qty": 5,
+      "buyPrice": 30,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795094014570",
+      "name": "Gam Tep 100m",
+      "qty": 5,
+      "buyPrice": 55,
+      "sellPrice": 70,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795094113682",
+      "name": "Metador Pencil  I Teen",
+      "qty": 12,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795094187960",
+      "name": "Matador Pencil  I Teen",
+      "qty": 12,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795094238938",
+      "name": "Matador Pencil Smoothy",
+      "qty": 12,
+      "buyPrice": 7,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795094294096",
+      "name": "Petra Pencil Black",
+      "qty": 19,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795094457888",
+      "name": "Doms Fusion Pensil",
+      "qty": 30,
+      "buyPrice": 8,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795095381111",
+      "name": "Vomra",
+      "qty": 12,
+      "buyPrice": 5,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795095437302",
+      "name": "Red Suta",
+      "qty": 24,
+      "buyPrice": 3,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795095499478",
+      "name": "Sonali Rim 50 GSM",
+      "qty": 2,
+      "buyPrice": 480,
+      "sellPrice": 600,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795095606324",
+      "name": "Matador Pen Hi- School",
+      "qty": 142,
+      "buyPrice": 4.2,
+      "sellPrice": 5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795095804213",
+      "name": "Deki Clip Board",
+      "qty": 0,
+      "buyPrice": 20,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795095884060",
+      "name": "Deli Clip Board",
+      "qty": 10,
+      "buyPrice": 20,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795096060828",
+      "name": "Barno Clip Board",
+      "qty": 6,
+      "buyPrice": 75,
+      "sellPrice": 100,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795097409585",
+      "name": "Haooy Nappy Diaper",
+      "qty": 14,
+      "buyPrice": 82,
+      "sellPrice": 100,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795097908557",
+      "name": "Ananna Sanitary Napkin",
+      "qty": 3,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795098004430",
+      "name": "Ananna Sanitary Napkin Heavy Flow",
+      "qty": 3,
+      "buyPrice": 135,
+      "sellPrice": 180,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795098084685",
+      "name": "Tali Khata-2 rim",
+      "qty": 3,
+      "buyPrice": 80,
+      "sellPrice": 120,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795098133285",
+      "name": "Tali Khata-3 rim",
+      "qty": 3,
+      "buyPrice": 120,
+      "sellPrice": 160,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795244039718",
+      "name": "Doms' wooden Colour pencils (small)",
+      "qty": 10,
+      "buyPrice": 35,
+      "sellPrice": 60,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795417465873",
+      "name": "Stamp 100",
+      "qty": 33,
+      "buyPrice": 110,
+      "sellPrice": 140,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795417591166",
+      "name": "Stamp 50",
+      "qty": 15,
+      "buyPrice": 55,
+      "sellPrice": 80,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795440658995",
+      "name": "Good Luck Pencil Box (Big)",
+      "qty": 5,
+      "buyPrice": 40,
+      "sellPrice": 50,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795440700890",
+      "name": "Good Luck Pencil Box (Small)",
+      "qty": 4,
+      "buyPrice": 35,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795440755084",
+      "name": "Fresh Pencil Box (Big)",
+      "qty": 5,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795445740414",
+      "name": "Smash 500 pro",
+      "qty": 20,
+      "buyPrice": 13,
+      "sellPrice": 25,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795446110074",
+      "name": "T-10  Cork",
+      "qty": 12,
+      "buyPrice": 15,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795446347314",
+      "name": "G-10 Golden Wing",
+      "qty": 11,
+      "buyPrice": 25,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795448892809",
+      "name": "Racket Bat 103",
+      "qty": 2,
+      "buyPrice": 160,
+      "sellPrice": 300,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795448940800",
+      "name": "Racket Bat 288",
+      "qty": 2,
+      "buyPrice": 260,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795449262065",
+      "name": "Car",
+      "qty": 1,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795502869657",
+      "name": "GP Minute Card 50",
+      "qty": 30,
+      "buyPrice": 47.73,
+      "sellPrice": 50,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795502919870",
+      "name": "GP MB Card 50",
+      "qty": 20,
+      "buyPrice": 48,
+      "sellPrice": 50,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795502958606",
+      "name": "Tempera Paints Water Colour",
+      "qty": 12,
+      "buyPrice": 23,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795503389732",
+      "name": "Fresh Bangla khata 35",
+      "qty": 52,
+      "buyPrice": 27,
+      "sellPrice": 35,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795503484229",
+      "name": "Fresh Math khata 35",
+      "qty": 56,
+      "buyPrice": 27,
+      "sellPrice": 35,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795503519782",
+      "name": "Fresh English khata 35",
+      "qty": 34,
+      "buyPrice": 27,
+      "sellPrice": 35,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795503573134",
+      "name": "Fresh Math khata 65",
+      "qty": 4,
+      "buyPrice": 58,
+      "sellPrice": 65,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795503610397",
+      "name": "Fresh Math khata 55",
+      "qty": 19,
+      "buyPrice": 48,
+      "sellPrice": 55,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795504328966",
+      "name": "Fresh Bangla khata 32",
+      "qty": 23,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795504461910",
+      "name": "Fresh Math khata 32",
+      "qty": 4,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795504506427",
+      "name": "Fresh English khata 32",
+      "qty": 19,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795504655420",
+      "name": "Good Luck Rraser Jar (Small)",
+      "qty": 36,
+      "buyPrice": 4,
+      "sellPrice": 5,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795504828554",
+      "name": "Adorsho Lipi",
+      "qty": 15,
+      "buyPrice": 30,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795505131521",
+      "name": "photo paper glossy a4",
+      "qty": 7,
+      "buyPrice": 90,
+      "sellPrice": 1,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795505717936",
+      "name": "GP Skitto Sim",
+      "qty": 3,
+      "buyPrice": 199,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795505760254",
+      "name": "GP Skitto Sim Kit",
+      "qty": 1,
+      "buyPrice": 299,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795516624274",
+      "name": "Ampara",
+      "qty": 22,
+      "buyPrice": 15,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535026829",
+      "name": "Banglalink MD Card 50",
+      "qty": 0,
+      "buyPrice": 48,
+      "sellPrice": 50,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535283773",
+      "name": "Airtel Minute Card 20",
+      "qty": 75,
+      "buyPrice": 18.81,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535326804",
+      "name": "Airtel MB Card 30",
+      "qty": 15,
+      "buyPrice": 28,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535387124",
+      "name": "Robi Minute Card 30",
+      "qty": 42,
+      "buyPrice": 28.42,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535435426",
+      "name": "Robi MB Card 40",
+      "qty": 27,
+      "buyPrice": 38,
+      "sellPrice": 40,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535495643",
+      "name": "Banglalink Minet 30",
+      "qty": 35,
+      "buyPrice": 28.32,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795535524130",
+      "name": "Gp Recharg Card 20",
+      "qty": 8,
+      "buyPrice": 20,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795603488487",
+      "name": "High Lighter Civirs",
+      "qty": 24,
+      "buyPrice": 20,
+      "sellPrice": 35,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795603556718",
+      "name": "High Lighter Good Luck",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795603721252",
+      "name": "Stapler pin Kangaro",
+      "qty": 20,
+      "buyPrice": 21,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795614155916",
+      "name": "Super Glue",
+      "qty": 2,
+      "buyPrice": 12,
+      "sellPrice": 20,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795675416339",
+      "name": "Passport Photo  4ch",
+      "qty": 81.89999999999999,
+      "buyPrice": 40,
+      "sellPrice": 60,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795789534066",
+      "name": "Cirkle SIm Kit",
+      "qty": 13,
+      "buyPrice": 150,
+      "sellPrice": 300,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795789762903",
+      "name": "Cirkle SIm",
+      "qty": 5,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795789859940",
+      "name": "Robi SIm Kit",
+      "qty": 13,
+      "buyPrice": 150,
+      "sellPrice": 300,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795789888701",
+      "name": "Robi SIm",
+      "qty": 5,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795849525893",
+      "name": "Bl Gold 400",
+      "qty": 1,
+      "buyPrice": 307,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795849571342",
+      "name": "Bl Sim 250",
+      "qty": 3,
+      "buyPrice": 180,
+      "sellPrice": 250,
+      "minStock": 2,
+      "category": "SIM"
+    },
+    {
+      "id": "STK-1795849600573",
+      "name": "Bl sim kit",
+      "qty": 6,
+      "buyPrice": 141,
+      "sellPrice": 250,
+      "minStock": 2,
+      "category": "SIM"
+    },
+    {
+      "id": "STK-1795871173734",
+      "name": "Teletalk sim",
+      "qty": 10,
+      "buyPrice": 150,
+      "sellPrice": 250,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795952971927",
+      "name": "BL MD Card 50",
+      "qty": 19,
+      "buyPrice": 48,
+      "sellPrice": 50,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1795953808275",
+      "name": "Dista Khata",
+      "qty": 4,
+      "buyPrice": 25,
+      "sellPrice": 30,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796023893947",
+      "name": "Photocopy",
+      "qty": 814,
+      "buyPrice": 2.5,
+      "sellPrice": 3,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796024099849",
+      "name": "Teletalk sim Kit",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796051241598",
+      "name": "slime mold",
+      "qty": 20,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796052262866",
+      "name": "Good Luck Pencil 2B",
+      "qty": 10,
+      "buyPrice": 8,
+      "sellPrice": 15,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796052896889",
+      "name": "Good Luck Rraser  (Big)",
+      "qty": 14,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796053009231",
+      "name": "Good Luck Sharpener (Big)",
+      "qty": 27,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796106617090",
+      "name": "NID Print",
+      "category": "Online",
+      "qty": 0,
+      "buyPrice": 150,
+      "sellPrice": 200,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796106800136",
+      "name": "NID Photocopy Combo 3",
+      "category": "Photocopy",
+      "qty": 974,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796111573723",
+      "name": "Hamid Super Coil",
+      "category": "Mosquito Coil",
+      "qty": 6,
+      "buyPrice": 50,
+      "sellPrice": 56,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796128754440",
+      "name": "Fresh Spark Pen",
+      "category": "Stationery",
+      "qty": 47,
+      "buyPrice": 7,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796135247805",
+      "name": "Print",
+      "category": "service",
+      "qty": 85,
+      "buyPrice": 5,
+      "sellPrice": 10,
+      "minStock": 2
+    },
+    {
+      "id": "STK-1796197564904",
+      "name": "Good Luck Rraser Haney Bee",
+      "qty": 40,
+      "buyPrice": 6,
+      "sellPrice": 10,
+      "category": "Stationery"
+    },
+    {
+      "id": "STK-1796197958816",
+      "name": "Marker Pen Small CD/DVD",
+      "qty": 12,
+      "buyPrice": 20,
+      "sellPrice": 30,
+      "category": "Stationery"
+    },
+    {
+      "id": "STK-1796198061830",
+      "name": "Good Luck Rabbit Sharpener",
+      "qty": 18,
+      "buyPrice": 10,
+      "sellPrice": 15,
+      "category": "Stationery"
+    },
+    {
+      "id": "STK-1796198213908",
+      "name": "Bl Sim 400",
+      "qty": 1,
+      "buyPrice": 300,
+      "sellPrice": 400,
+      "category": "SIM"
+    }
+  ],
+  "ledger": [
+    {
+      "id": "LED-1796133187116",
+      "date": "2026-12-01",
+      "time": "৭:৫৩:০৭ PM",
+      "type": "income",
+      "desc": "service",
+      "amount": 45
+    },
+    {
+      "id": "LED-1796049289143",
+      "date": "2026-11-30",
+      "time": "৮:৩৪:৪৯ PM",
+      "type": "expense",
+      "desc": "আনার,আপেল",
+      "amount": 1250
+    },
+    {
+      "id": "LED-1796036388580",
+      "date": "2026-11-30",
+      "time": "৪:৫৯:৪৮ PM",
+      "type": "expense",
+      "desc": "Bajar",
+      "amount": 80
+    },
+    {
+      "id": "LED-1795841059996",
+      "date": "2026-11-28",
+      "time": "১০:৪৪:১৯ AM",
+      "type": "expense",
+      "desc": "লোন কিস্তি",
+      "amount": 7140
+    },
+    {
+      "id": "LED-1795841004516",
+      "date": "2026-11-27",
+      "time": "১০:৪৩:২৪ AM",
+      "type": "expense",
+      "desc": "Bajar",
+      "amount": 150
+    },
+    {
+      "id": "LED-1795789968104",
+      "date": "2026-11-27",
+      "time": "৮:৩২:৪৮ PM",
+      "type": "expense",
+      "desc": "Fexo",
+      "amount": 45
+    },
+    {
+      "id": "LED-1795690310468",
+      "date": "2026-11-26",
+      "time": "৪:৫১:৫০ PM",
+      "type": "expense",
+      "desc": "Toilet Cleen",
+      "amount": 500
+    },
+    {
+      "id": "LED-1795690259016",
+      "date": "2026-11-26",
+      "time": "৪:৫০:৫৯ PM",
+      "type": "expense",
+      "desc": "পিয়াজ ৫ kg",
+      "amount": 230
+    },
+    {
+      "id": "LED-1795606945887",
+      "date": "2026-11-25",
+      "time": "৫:৪২:২৫ PM",
+      "type": "income",
+      "desc": "Bkash Cashback",
+      "amount": 160
+    },
+    {
+      "id": "LED-1795590628955",
+      "date": "2026-11-25",
+      "time": "১:১০:২৮ PM",
+      "type": "expense",
+      "desc": "চানাচুর 1 kg",
+      "amount": 270
+    },
+    {
+      "id": "LED-1795528479691",
+      "date": "2026-11-24",
+      "time": "৭:৫৪:৩৯ PM",
+      "type": "expense",
+      "desc": "ণাস্তা",
+      "amount": 50
+    },
+    {
+      "id": "LED-1795516749138",
+      "date": "2026-11-24",
+      "time": "৪:৩৯:০৯ PM",
+      "type": "expense",
+      "desc": "Suger 3p",
+      "amount": 324
+    },
+    {
+      "id": "LED-1795516721763",
+      "date": "2026-11-24",
+      "time": "৪:৩৮:৪১ PM",
+      "type": "expense",
+      "desc": "Bajar",
+      "amount": 100
+    },
+    {
+      "id": "LED-1795497723202",
+      "date": "2026-11-24",
+      "time": "১১:২২:০৩ AM",
+      "type": "expense",
+      "desc": "হেক্সাশোল",
+      "amount": 140
+    },
+    {
+      "id": "LED-1795497693545",
+      "date": "2026-11-24",
+      "time": "১১:২১:৩৩ AM",
+      "type": "expense",
+      "desc": "আইসক্রিম",
+      "amount": 150
+    },
+    {
+      "id": "LED-1795447782428",
+      "date": "2026-11-23",
+      "time": "৯:২৯:৪২ PM",
+      "type": "expense",
+      "desc": "লেবূ  17 p",
+      "amount": 100
+    },
+    {
+      "id": "LED-1795436695098",
+      "date": "2026-11-23",
+      "time": "৬:২৪:৫৫ PM",
+      "type": "expense",
+      "desc": "বাজার",
+      "amount": 170
+    },
+    {
+      "id": "LED-1795421265287",
+      "date": "2026-11-23",
+      "time": "২:০৭:৪৫ PM",
+      "type": "expense",
+      "desc": "বাজার মাস্ কলাই এর ডাল",
+      "amount": 170
+    },
+    {
+      "id": "LED-1795412550185",
+      "date": "2026-11-23",
+      "time": "১১:৪২:৩০ AM",
+      "type": "expense",
+      "desc": "দোকানের রেক",
+      "amount": 11000
+    },
+    {
+      "id": "LED-1795324148578",
+      "date": "2026-11-22",
+      "time": "১১:০৯:০৮ AM",
+      "type": "expense",
+      "desc": "House Made",
+      "amount": 1000
+    },
+    {
+      "id": "LED-1795188391453",
+      "date": "2026-11-20",
+      "time": "৯:২৬:৩১ PM",
+      "type": "income",
+      "desc": "cha",
+      "amount": 5
+    },
+    {
+      "id": "LED-1795188382675",
+      "date": "2026-11-20",
+      "time": "৯:২৬:২২ PM",
+      "type": "expense",
+      "desc": "Bajar",
+      "amount": 100
+    },
+    {
+      "id": "LED-1795098263644",
+      "date": "2026-11-19",
+      "time": "৮:২৪:২৩ PM",
+      "type": "income",
+      "desc": "Bajar",
+      "amount": 30
+    },
+    {
+      "id": "LED-1795098247757",
+      "date": "2026-11-19",
+      "time": "৮:২৪:০৭ PM",
+      "type": "income",
+      "desc": "nasta",
+      "amount": 20
+    },
+    {
+      "id": "LED-1795098229573",
+      "date": "2026-11-19",
+      "time": "৮:২৩:৪৯ PM",
+      "type": "expense",
+      "desc": "তাজিন ভাড়া",
+      "amount": 46
+    },
+    {
+      "id": "LED-1794977267790",
+      "date": "2026-11-18",
+      "time": "১০:৪৭:৪৭ AM",
+      "type": "income",
+      "desc": "বাদাম",
+      "amount": 20
+    },
+    {
+      "id": "LED-1794977248128",
+      "date": "2026-11-18",
+      "time": "১০:৪৭:২৮ AM",
+      "type": "expense",
+      "desc": "লবন ২ KG",
+      "amount": 80
+    },
+    {
+      "id": "LED-1794891212484",
+      "date": "2026-11-17",
+      "time": "১০:৫৩:৩২ AM",
+      "type": "expense",
+      "desc": "জাটকা মাছ ৫ কেজি",
+      "amount": 600
+    },
+    {
+      "id": "LED-1794891178106",
+      "date": "2026-11-17",
+      "time": "১০:৫২:৫৮ AM",
+      "type": "expense",
+      "desc": "Muskan Techer Madam",
+      "amount": 1000
+    },
+    {
+      "id": "LED-1794842671936",
+      "date": "2026-11-16",
+      "time": "৯:২৪:৩১ PM",
+      "type": "expense",
+      "desc": "চা,লেবূ",
+      "amount": 75
+    }
+  ],
+  "debts": [
+    {
+      "id": "DEBT-1796208484304",
+      "name": "Mintu Vai",
+      "phone": "01911865049",
+      "date": "2026-12-02",
+      "desc": "Me super LED,photocopy 20",
+      "amount": 120,
+      "payments": []
+    },
+    {
+      "id": "DEBT-INV-20261201135655-8299",
+      "name": "সাধারণ ক্রেতা",
+      "phone": "",
+      "date": "2026-12-01",
+      "desc": "ইনভয়েস INV-20261201135655-8299",
+      "amount": 20,
+      "payments": [
+        {
+          "id": "PAY-1796138051087",
+          "date": "2026-12-01",
+          "time": "৯:১৪:১১ PM",
+          "amount": 20,
+          "note": "cash"
+        }
+      ],
+      "invoiceId": "INV-20261201135655-8299"
+    },
+    {
+      "id": "DEBT-1796129650697",
+      "name": "Jainal Abedin",
+      "phone": "0 1751-740092",
+      "date": "2026-12-01",
+      "desc": "proshno",
+      "amount": 103,
+      "payments": []
+    },
+    {
+      "id": "DEBT-1796129455675",
+      "name": "Jainal Abedin",
+      "phone": "0 1751-740092",
+      "date": "2026-11-30",
+      "desc": "স্কুলে বার্সিক পরীক্ষার প্রশ্ন",
+      "amount": 3788,
+      "payments": []
+    },
+    {
+      "id": "DEBT-1796127107018",
+      "name": "Anarul কলা ওয়ালা",
+      "phone": "",
+      "date": "2026-11-29",
+      "desc": "বিকাশ ও স্যালাইম",
+      "amount": 230,
+      "payments": []
+    },
+    {
+      "id": "DEBT-1796123744617",
+      "name": "Mintu Vai",
+      "phone": "01911865049",
+      "date": "2026-11-30",
+      "desc": "LED Light Me super",
+      "amount": 100,
+      "payments": []
+    },
+    {
+      "id": "DEBT-1796123635021",
+      "name": "Golam Rabbi",
+      "phone": "01914563470",
+      "date": "2026-12-01",
+      "desc": "Rocket cash In",
+      "amount": 2000,
+      "payments": []
+    },
+    {
+      "id": "DEBT-INV-20261201055432-1566",
+      "name": "সাধারণ ক্রেতা",
+      "phone": "",
+      "date": "2026-12-01",
+      "desc": "ইনভয়েস INV-20261201055432-1566",
+      "amount": 9,
+      "payments": [
+        {
+          "id": "PAY-1796138096799",
+          "date": "2026-12-01",
+          "time": "৯:১৪:৫৬ PM",
+          "amount": 9,
+          "note": ""
+        }
+      ],
+      "invoiceId": "INV-20261201055432-1566"
+    },
+    {
+      "id": "DEBT-1795528403964",
+      "name": "Mintu Vai",
+      "phone": "01911865049",
+      "date": "2026-11-24",
+      "desc": "Bl Recharg",
+      "amount": 350,
+      "payments": []
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-20261202064044-18",
+      "date": "2026-12-02",
+      "time": "১২:৪০:৪৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "kind": "stock",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 10,
+      "discount": 0,
+      "total": 10,
+      "paid": 10,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261202063843-58",
+      "date": "2026-12-02",
+      "time": "১২:৩৮:৪৩ PM",
+      "customer": "Khokon",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "kind": "stock",
+          "qty": 1,
+          "price": 60,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        },
+        {
+          "product": "Photocopy",
+          "kind": "stock",
+          "qty": 5,
+          "price": 3,
+          "discount": 5,
+          "total": 10,
+          "gross": 15
+        }
+      ],
+      "subtotal": 75,
+      "discount": 5,
+      "total": 70,
+      "paid": 70,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261202061141-73",
+      "date": "2026-12-02",
+      "time": "১২:১১:৪১ PM",
+      "customer": "Anower Vai Driver",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "kind": "stock",
+          "qty": 2,
+          "price": 60,
+          "discount": 0,
+          "total": 120,
+          "gross": 120
+        },
+        {
+          "product": "Photocopy",
+          "kind": "stock",
+          "qty": 20,
+          "price": 3,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        },
+        {
+          "product": "NID Photocopy Combo 3",
+          "kind": "stock",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 190,
+      "discount": 0,
+      "total": 190,
+      "paid": 190,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201155552-9332",
+      "date": "2026-12-01",
+      "time": "৯:৫৫:৫২ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 1,
+          "price": 60,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        },
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 70,
+      "discount": 0,
+      "total": 70,
+      "paid": 70,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201151201-8173",
+      "date": "2026-12-01",
+      "time": "৯:১২:০১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Magic Book",
+          "qty": 1,
+          "price": 200,
+          "discount": 20,
+          "total": 180,
+          "gross": 200
+        },
+        {
+          "product": "Print",
+          "qty": 7,
+          "price": 10,
+          "discount": 0,
+          "total": 70,
+          "gross": 70
+        }
+      ],
+      "subtotal": 270,
+      "discount": 20,
+      "total": 250,
+      "paid": 250,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201144719-6789",
+      "date": "2026-12-01",
+      "time": "৮:৪৭:১৯ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 14,
+          "price": 3,
+          "discount": 2,
+          "total": 40,
+          "gross": 42
+        }
+      ],
+      "subtotal": 42,
+      "discount": 2,
+      "total": 40,
+      "paid": 40,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201142758-8056",
+      "date": "2026-12-01",
+      "time": "৮:২৭:৫৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Print",
+          "qty": 8,
+          "price": 10,
+          "discount": 0,
+          "total": 80,
+          "gross": 80
+        }
+      ],
+      "subtotal": 80,
+      "discount": 0,
+      "total": 80,
+      "paid": 80,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201142540-4012",
+      "date": "2026-12-01",
+      "time": "৮:২৫:৪০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 3,
+          "price": 10,
+          "discount": 0,
+          "total": 30,
+          "gross": 30
+        }
+      ],
+      "subtotal": 30,
+      "discount": 0,
+      "total": 30,
+      "paid": 30,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201135655-8299",
+      "date": "2026-12-01",
+      "time": "৭:৫৬:৫৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Petra Pencil Black",
+          "qty": 2,
+          "price": 10,
+          "discount": 0,
+          "total": 20,
+          "gross": 20
+        }
+      ],
+      "subtotal": 20,
+      "discount": 0,
+      "total": 20,
+      "paid": 20,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201124847-4663",
+      "date": "2026-12-01",
+      "time": "৬:৪৮:৪৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 10,
+      "discount": 0,
+      "total": 10,
+      "paid": 10,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201123944-7063",
+      "date": "2026-12-01",
+      "time": "৬:৩৯:৪৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Fresh Spark Pen",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Orbit Blue Pen",
+          "qty": 2,
+          "price": 5,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 30,
+      "discount": 0,
+      "total": 30,
+      "paid": 30,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201120757-3009",
+      "date": "2026-12-01",
+      "time": "৬:০৭:৫৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 4,
+          "price": 10,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        }
+      ],
+      "subtotal": 40,
+      "discount": 0,
+      "total": 40,
+      "paid": 40,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201120308-7700",
+      "date": "2026-12-01",
+      "time": "৬:০৩:০৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Gp sim Kit",
+          "qty": 1,
+          "price": 400,
+          "discount": 50,
+          "total": 350,
+          "gross": 400
+        }
+      ],
+      "subtotal": 400,
+      "discount": 50,
+      "total": 350,
+      "paid": 350,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201114804-6532",
+      "date": "2026-12-01",
+      "time": "৫:৪৮:০৪ PM",
+      "customer": "kobir vai ck",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 4,
+          "price": 10,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        }
+      ],
+      "subtotal": 40,
+      "discount": 0,
+      "total": 40,
+      "paid": 40,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201074628-4260",
+      "date": "2026-12-01",
+      "time": "১:৪৬:২৮ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Orbit Red Pen",
+          "qty": 2,
+          "price": 5,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 10,
+      "discount": 0,
+      "total": 10,
+      "paid": 10,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201071531-4848",
+      "date": "2026-12-01",
+      "time": "১:১৫:৩১ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 4,
+          "price": 10,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        }
+      ],
+      "subtotal": 40,
+      "discount": 0,
+      "total": 40,
+      "paid": 40,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201063345-8125",
+      "date": "2026-12-01",
+      "time": "১২:৩৩:৪৫ PM",
+      "customer": "AKASHI AKTER",
+      "phone": "",
+      "lines": [
+        {
+          "product": "NID Print",
+          "qty": 1,
+          "price": 200,
+          "discount": 0,
+          "total": 200,
+          "gross": 200
+        },
+        {
+          "product": "NID Photocopy Combo 3",
+          "qty": 2,
+          "price": 10,
+          "discount": 0,
+          "total": 20,
+          "gross": 20
+        }
+      ],
+      "subtotal": 220,
+      "discount": 0,
+      "total": 220,
+      "paid": 220,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201061327-1549",
+      "date": "2026-12-01",
+      "time": "১২:১৩:২৭ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 6,
+          "price": 3,
+          "discount": 3,
+          "total": 15,
+          "gross": 18
+        }
+      ],
+      "subtotal": 18,
+      "discount": 3,
+      "total": 15,
+      "paid": 15,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201055432-1566",
+      "date": "2026-12-01",
+      "time": "১১:৫৪:৩২ AM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 3,
+          "price": 3,
+          "discount": 0,
+          "total": 9,
+          "gross": 9
+        }
+      ],
+      "subtotal": 9,
+      "discount": 0,
+      "total": 9,
+      "paid": 9,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261201054029-7199",
+      "date": "2026-11-30",
+      "time": "১১:৪০:২৯ AM",
+      "customer": "Jahangir Vai CK",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Fresh Math khata 55",
+          "qty": 2,
+          "price": 55,
+          "discount": 5,
+          "total": 105,
+          "gross": 110
+        }
+      ],
+      "subtotal": 110,
+      "discount": 5,
+      "total": 105,
+      "paid": 105,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130174509-32",
+      "date": "2026-11-30",
+      "time": "১১:৪৫:০৯ PM",
+      "customer": "Shehab",
+      "phone": "01954895399",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 1,
+          "price": 60,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        },
+        {
+          "product": "Print",
+          "qty": 2,
+          "price": 10,
+          "discount": 0,
+          "total": 20,
+          "gross": 20
+        }
+      ],
+      "subtotal": 80,
+      "discount": 0,
+      "total": 80,
+      "paid": 80,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130161635-41",
+      "date": "2026-11-30",
+      "time": "১০:১৬:৩৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Exam Fill Metador",
+          "qty": 1,
+          "price": 200,
+          "discount": 0,
+          "total": 200,
+          "gross": 200
+        },
+        {
+          "product": "Good Luck Sharpener (Big)",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Petra Pencil Black",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Good Luck Pencil 2B",
+          "qty": 1,
+          "price": 15,
+          "discount": 0,
+          "total": 15,
+          "gross": 15
+        },
+        {
+          "product": "Deli Clip Board",
+          "qty": 1,
+          "price": 40,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        },
+        {
+          "product": "Good Luck Sharpener (Big)",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "balun",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 295,
+      "discount": 0,
+      "total": 295,
+      "paid": 295,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130154616-39",
+      "date": "2026-11-30",
+      "time": "৯:৪৬:১৬ PM",
+      "customer": "Khokon",
+      "phone": "01906345922",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 1.2,
+          "price": 60,
+          "discount": 2,
+          "total": 70,
+          "gross": 72
+        }
+      ],
+      "subtotal": 72,
+      "discount": 2,
+      "total": 70,
+      "paid": 70,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130153814-84",
+      "date": "2026-11-30",
+      "time": "৯:৩৮:১৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Petra Pencil Black",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Good Luck Pencil 2B",
+          "qty": 1,
+          "price": 15,
+          "discount": 0,
+          "total": 15,
+          "gross": 15
+        },
+        {
+          "product": "Good Luck Rraser  (Big)",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Good Luck Sharpener (Big)",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        },
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 1,
+          "price": 45,
+          "discount": 0,
+          "total": 45,
+          "gross": 45
+        },
+        {
+          "product": "Photocopy",
+          "qty": 4,
+          "price": 3,
+          "discount": 0,
+          "total": 12,
+          "gross": 12
+        },
+        {
+          "product": "Photocopy",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 112,
+      "discount": 0,
+      "total": 112,
+      "paid": 112,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130151933-64",
+      "date": "2026-11-30",
+      "time": "৯:১৯:৩৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 3,
+          "price": 3,
+          "discount": 0,
+          "total": 9,
+          "gross": 9
+        },
+        {
+          "product": "print",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 19,
+      "discount": 0,
+      "total": 19,
+      "paid": 19,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130151203-83",
+      "date": "2026-11-30",
+      "time": "৯:১২:০৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 50,
+          "price": 3,
+          "discount": 0,
+          "total": 150,
+          "gross": 150
+        }
+      ],
+      "subtotal": 150,
+      "discount": 0,
+      "total": 150,
+      "paid": 150,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130150735-74",
+      "date": "2026-11-30",
+      "time": "৯:০৭:৩৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "slime mold",
+          "qty": 4,
+          "price": 15,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        }
+      ],
+      "subtotal": 60,
+      "discount": 0,
+      "total": 60,
+      "paid": 60,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130140104-63",
+      "date": "2026-11-30",
+      "time": "৮:০১:০৪ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 1.4,
+          "price": 60,
+          "discount": 0,
+          "total": 84,
+          "gross": 84
+        }
+      ],
+      "subtotal": 84,
+      "discount": 0,
+      "total": 84,
+      "paid": 84,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130135745-95",
+      "date": "2026-11-30",
+      "time": "৭:৫৭:৪৫ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "LED Light Me Super",
+          "qty": 1,
+          "price": 100,
+          "discount": 0,
+          "total": 100,
+          "gross": 100
+        }
+      ],
+      "subtotal": 100,
+      "discount": 0,
+      "total": 100,
+      "paid": 100,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130135650-90",
+      "date": "2026-11-30",
+      "time": "৭:৫৬:৫০ PM",
+      "customer": "Payel",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Fresh Pencil Box (Big)",
+          "qty": 1,
+          "price": 60,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        },
+        {
+          "product": "C3 wooden colored pencils (Small)",
+          "qty": 1,
+          "price": 40,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        },
+        {
+          "product": "bike",
+          "qty": 1,
+          "price": 30,
+          "discount": 0,
+          "total": 30,
+          "gross": 30
+        },
+        {
+          "product": "Deli Clip Board",
+          "qty": 1,
+          "price": 40,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        }
+      ],
+      "subtotal": 170,
+      "discount": 0,
+      "total": 170,
+      "paid": 170,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130131513-26",
+      "date": "2026-11-30",
+      "time": "৭:১৫:১৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 50,
+          "price": 3,
+          "discount": 0,
+          "total": 150,
+          "gross": 150
+        }
+      ],
+      "subtotal": 150,
+      "discount": 0,
+      "total": 150,
+      "paid": 150,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130125050-52",
+      "date": "2026-11-30",
+      "time": "৬:৫০:৫০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 10,
+      "discount": 0,
+      "total": 10,
+      "paid": 10,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130124956-34",
+      "date": "2026-11-30",
+      "time": "৬:৪৯:৫৬ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Hadia",
+          "qty": 1,
+          "price": 30,
+          "discount": 0,
+          "total": 30,
+          "gross": 30
+        }
+      ],
+      "subtotal": 30,
+      "discount": 0,
+      "total": 30,
+      "paid": 30,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130123740-13",
+      "date": "2026-11-30",
+      "time": "৬:৩৭:৪০ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 20,
+          "price": 3,
+          "discount": 0,
+          "total": 60,
+          "gross": 60
+        }
+      ],
+      "subtotal": 60,
+      "discount": 0,
+      "total": 60,
+      "paid": 60,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130120617-25",
+      "date": "2026-11-30",
+      "time": "৬:০৬:১৭ PM",
+      "customer": "Abdul Halim",
+      "phone": "01318763521",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 2.5,
+          "price": 60,
+          "discount": 0,
+          "total": 150,
+          "gross": 150
+        },
+        {
+          "product": "Photocopy",
+          "qty": 1,
+          "price": 20,
+          "discount": 0,
+          "total": 20,
+          "gross": 20
+        }
+      ],
+      "subtotal": 170,
+      "discount": 10,
+      "total": 160,
+      "paid": 160,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130112618-53",
+      "date": "2026-11-30",
+      "time": "৫:২৬:১৮ PM",
+      "customer": "Ripon Dada",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Passport Photo  4ch",
+          "qty": 2,
+          "price": 60,
+          "discount": 0,
+          "total": 120,
+          "gross": 120
+        },
+        {
+          "product": "Photocopy",
+          "qty": 7,
+          "price": 3,
+          "discount": 0,
+          "total": 21,
+          "gross": 21
+        },
+        {
+          "product": "print",
+          "qty": 1,
+          "price": 10,
+          "discount": 0,
+          "total": 10,
+          "gross": 10
+        }
+      ],
+      "subtotal": 151,
+      "discount": 11,
+      "total": 140,
+      "paid": 140,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130072903-65",
+      "date": "2026-11-30",
+      "time": "১:২৯:০৩ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "Photocopy",
+          "qty": 10,
+          "price": 3,
+          "discount": 5,
+          "total": 25,
+          "gross": 30
+        }
+      ],
+      "subtotal": 30,
+      "discount": 5,
+      "total": 25,
+      "paid": 25,
+      "due": 0,
+      "note": ""
+    },
+    {
+      "id": "INV-20261130072316-99",
+      "date": "2026-11-30",
+      "time": "১:২৩:১৬ PM",
+      "customer": "সাধারণ ক্রেতা",
+      "phone": "",
+      "lines": [
+        {
+          "product": "pc",
+          "qty": 2,
+          "price": 20,
+          "discount": 0,
+          "total": 40,
+          "gross": 40
+        },
+        {
+          "product": "photocopy",
+          "qty": 5,
+          "price": 3,
+          "discount": 0,
+          "total": 15,
+          "gross": 15
+        }
+      ],
+      "subtotal": 55,
+      "discount": 0,
+      "total": 55,
+      "paid": 55,
+      "due": 0,
+      "note": ""
+    }
+  ],
+  "services": [],
+  "businessProfile": {},
+  "themePrefs": {},
+  "voiceAnnouncement": {
+    "text": "free",
+    "minutes": 1
+  },
+  "cashNotes": {
+    "1": 0,
+    "2": 0,
+    "5": 0,
+    "10": 0,
+    "20": 0,
+    "50": 0,
+    "100": 0,
+    "200": 0,
+    "500": 18,
+    "1000": 36
+  },
+  "cashUpdated": "১২:১৬:২৫ PM",
+  "theme": "dark",
+  "lang": "en",
+  "invoicePayments": [
+    {
+      "id": "RCV-INV-20261130072316-99",
+      "invoiceId": "INV-20261130072316-99",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 55,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130072903-65",
+      "invoiceId": "INV-20261130072903-65",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 25,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130112618-53",
+      "invoiceId": "INV-20261130112618-53",
+      "date": "2026-11-30",
+      "customer": "Ripon Dada",
+      "amount": 140,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130120617-25",
+      "invoiceId": "INV-20261130120617-25",
+      "date": "2026-11-30",
+      "customer": "Abdul Halim",
+      "amount": 160,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130123740-13",
+      "invoiceId": "INV-20261130123740-13",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 60,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130124956-34",
+      "invoiceId": "INV-20261130124956-34",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 30,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130125050-52",
+      "invoiceId": "INV-20261130125050-52",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 10,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130131513-26",
+      "invoiceId": "INV-20261130131513-26",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 150,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130135650-90",
+      "invoiceId": "INV-20261130135650-90",
+      "date": "2026-11-30",
+      "customer": "Payel",
+      "amount": 170,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130135745-95",
+      "invoiceId": "INV-20261130135745-95",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 100,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130140104-63",
+      "invoiceId": "INV-20261130140104-63",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 84,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130150735-74",
+      "invoiceId": "INV-20261130150735-74",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 60,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130151203-83",
+      "invoiceId": "INV-20261130151203-83",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 150,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130151933-64",
+      "invoiceId": "INV-20261130151933-64",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 19,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130153814-84",
+      "invoiceId": "INV-20261130153814-84",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 112,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130154616-39",
+      "invoiceId": "INV-20261130154616-39",
+      "date": "2026-11-30",
+      "customer": "Khokon",
+      "amount": 70,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130161635-41",
+      "invoiceId": "INV-20261130161635-41",
+      "date": "2026-11-30",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 295,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261130174509-32",
+      "invoiceId": "INV-20261130174509-32",
+      "date": "2026-11-30",
+      "customer": "Shehab",
+      "amount": 80,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201054029-7199",
+      "invoiceId": "INV-20261201054029-7199",
+      "date": "2026-11-30",
+      "customer": "Jahangir Vai CK",
+      "amount": 105,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201061327-1549",
+      "invoiceId": "INV-20261201061327-1549",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 15,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201063345-8125",
+      "invoiceId": "INV-20261201063345-8125",
+      "date": "2026-12-01",
+      "customer": "AKASHI AKTER",
+      "amount": 220,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201071531-4848",
+      "invoiceId": "INV-20261201071531-4848",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 40,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201074628-4260",
+      "invoiceId": "INV-20261201074628-4260",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 10,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201114804-6532",
+      "invoiceId": "INV-20261201114804-6532",
+      "date": "2026-12-01",
+      "customer": "kobir vai ck",
+      "amount": 40,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201120308-7700",
+      "invoiceId": "INV-20261201120308-7700",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 350,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201120757-3009",
+      "invoiceId": "INV-20261201120757-3009",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 40,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201123944-7063",
+      "invoiceId": "INV-20261201123944-7063",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 30,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201124847-4663",
+      "invoiceId": "INV-20261201124847-4663",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 10,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201142540-4012",
+      "invoiceId": "INV-20261201142540-4012",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 30,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201142758-8056",
+      "invoiceId": "INV-20261201142758-8056",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 80,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201144719-6789",
+      "invoiceId": "INV-20261201144719-6789",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 40,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261201151201-8173",
+      "invoiceId": "INV-20261201151201-8173",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 250,
+      "type": "initial"
+    },
+    {
+      "id": "PAY-1796138051087",
+      "invoiceId": "INV-20261201135655-8299",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 20,
+      "type": "collection"
+    },
+    {
+      "id": "PAY-1796138096799",
+      "invoiceId": "INV-20261201055432-1566",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 9,
+      "type": "collection"
+    },
+    {
+      "id": "RCV-INV-20261201155552-9332",
+      "invoiceId": "INV-20261201155552-9332",
+      "date": "2026-12-01",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 70,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261202061141-73",
+      "invoiceId": "INV-20261202061141-73",
+      "date": "2026-12-02",
+      "customer": "Anower Vai Driver",
+      "amount": 190,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261202063843-58",
+      "invoiceId": "INV-20261202063843-58",
+      "date": "2026-12-02",
+      "customer": "Khokon",
+      "amount": 70,
+      "type": "initial"
+    },
+    {
+      "id": "RCV-INV-20261202064044-18",
+      "invoiceId": "INV-20261202064044-18",
+      "date": "2026-12-02",
+      "customer": "সাধারণ ক্রেতা",
+      "amount": 10,
+      "type": "initial"
+    }
+  ]
+}
