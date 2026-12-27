@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purchases & Suppliers - Station Shop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h2>স্টক ক্রয় ও সরবরাহকারী</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <a class="btn small" href="index.html">ড্যাশবোর্ড</a>
+      <button class="btn" onclick="openForm()">+ নতুন ক্রয়</button>
+    </div>
+  </div>
+
+  <div class="stats" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px">
+    <div class="card" style="text-align:center;margin:0"><h4 style="margin:0 0 4px;font-size:12px;color:var(--muted)">মোট ক্রয়</h4><p style="margin:0;font-size:18px;font-weight:bold;color:var(--accent)">৳<span id="statTotal">0</span></p></div>
+    <div class="card" style="text-align:center;margin:0"><h4 style="margin:0 0 4px;font-size:12px;color:var(--muted)">মোট পরিশোধ</h4><p style="margin:0;font-size:18px;font-weight:bold;color:var(--accent)">৳<span id="statPaid">0</span></p></div>
+    <div class="card" style="text-align:center;margin:0"><h4 style="margin:0 0 4px;font-size:12px;color:var(--muted)">সরবরাহকারী বকেয়া</h4><p style="margin:0;font-size:18px;font-weight:bold;color:var(--accent)">৳<span id="statDue">0</span></p></div>
+  </div>
+
+  <div class="card">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <input id="search" placeholder="প্রোডাক্ট / সরবরাহকারী / মেমো সার্চ" oninput="renderList()">
+      <input id="filterDate" type="date" onchange="renderList()">
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>তারিখ</th><th>প্রোডাক্ট</th><th>ক্যাটাগরি</th>
+          <th>সরবরাহকারী</th><th>Qty</th><th>ক্রয়</th>
+          <th>মোট</th><th>পরিশোধ</th><th>বাকি</th><th>অ্যাকশন</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="modal hidden" id="formModal">
+  <div class="modal-box">
+    <h3>নতুন ক্রয় এন্ট্রি</h3>
+    <input id="pProduct" placeholder="প্রোডাক্টের নাম (নতুন হলেও চলবে)">
+    <input id="pCategory" placeholder="ক্যাটাগরি (Electric, Hardware...)">
+    <input id="pSupplier" placeholder="সরবরাহকারীর নাম">
+    <input id="pMemo" placeholder="মেমো/বিল নং (ঐচ্ছিক)">
+    <input id="pDate" type="date">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <input id="pQty" type="number" placeholder="পরিমাণ">
+      <input id="pBuy" type="number" placeholder="ক্রয়মূল্য (প্রতি)">
+    </div>
+    <input id="pSell" type="number" placeholder="বিক্রয়মূল্য (প্রতি)">
+    <input id="pPaid" type="number" placeholder="পরিশোধ (৳) - ঐচ্ছিক">
+    <div style="text-align:right;margin-top:10px">
+      <button class="btn danger small" onclick="closeForm()">বাতিল</button>
+      <button class="btn small" onclick="savePurchase()">সেভ</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+let purchases = [], products = [];
+
+requireAuth(() => loadAll());
+
+async function loadAll(){
+  const purSnap = await db.collection('purchases').orderBy('createdAt','desc').get();
+  purchases = purSnap.docs.map(d => ({ id:d.id, ...d.data() }));
+  const prodSnap = await db.collection('products').get();
+  products = prodSnap.docs.map(d => ({ id:d.id, ...d.data() }));
+  renderList();
+  renderStats();
+}
+
+function renderStats(){
+  let total = 0, paid = 0, due = 0;
+  purchases.forEach(p => {
+    const t = Number(p.total) || (Number(p.qty)||0)*(Number(p.buyPrice)||0);
+    const pd = Number(p.paid)||0;
+    total += t; paid += pd; due += Math.max(0, t-pd);
+  });
+  document.getElementById('statTotal').innerText = total;
+  document.getElementById('statPaid').innerText = paid;
+  document.getElementById('statDue').innerText = due;
+}
+
+function renderList(){
+  const q = (document.getElementById('search').value||'').toLowerCase();
+  const fd = document.getElementById('filterDate').value;
+  const tbody = document.getElementById('tbody');
+  tbody.innerHTML = '';
+  purchases.filter(p => {
+    const txt = `${p.product||''} ${p.supplier||''} ${p.memo||''}`.toLowerCase();
+    return txt.includes(q) && (!fd || p.date === fd);
+  }).forEach(p => {
+    const t = Number(p.total) || (Number(p.qty)||0)*(Number(p.buyPrice)||0);
+    const pd = Number(p.paid)||0;
+    const rem = Math.max(0, t-pd);
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${p.date||''}</td>
+      <td>${p.product||''}</td>
+      <td>${p.category||''}</td>
+      <td>${p.supplier||''}</td>
+      <td>${p.qty||0}</td>
+      <td>৳${p.buyPrice||0}</td>
+      <td>৳${t}</td>
+      <td>৳${pd}</td>
+      <td>৳${rem}</td>
+      <td>
+        <button class="btn small danger" onclick="deletePurchase('${p.id}')">ডিলিট</button>
+      </td>`;
+    tbody.appendChild(tr);
+  });
+}
+
+function openForm(){
+  document.getElementById('formModal').classList.remove('hidden');
+  document.getElementById('pDate').value = new Date().toISOString().slice(0,10);
+}
+function closeForm(){ document.getElementById('formModal').classList.add('hidden'); }
+
+async function savePurchase(){
+  const product = document.getElementById('pProduct').value.trim();
+  const qty = Number(document.getElementById('pQty').value)||0;
+  const buyPrice = Number(document.getElementById('pBuy').value)||0;
+  const sellPrice = Number(document.getElementById('pSell').value)||0;
+  if(!product || !qty || !buyPrice){ alert('প্রোডাক্ট, পরিমাণ ও ক্রয়মূল্য দিন'); return; }
+
+  const total = qty * buyPrice;
+  const paid = Number(document.getElementById('pPaid').value)||0;
+  const date = document.getElementById('pDate').value || new Date().toISOString().slice(0,10);
+  const now = new Date();
+  const time = now.toLocaleTimeString('bn-BD');
+  const supplier = document.getElementById('pSupplier').value.trim() || 'অজানা সরবরাহকারী';
+  const category = document.getElementById('pCategory').value.trim() || 'অন্যান্য';
+
+  const purRef = db.collection('purchases').doc();
+  await purRef.set({
+    id: purRef.id, date, time,
+    memo: document.getElementById('pMemo').value.trim(),
+    product, category, supplier,
+    qty, buyPrice, sellPrice, total, paid,
+    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+  });
+
+  const norm = normalizeName(product);
+  const existing = products.find(p => (p.normName || normalizeName(p.name)) === norm);
+  if(existing){
+    await db.collection('products').doc(existing.id).update({
+      stock: firebase.firestore.FieldValue.increment(qty),
+      buyPrice, sellPrice: sellPrice || existing.sellPrice || 0
+    });
+  } else {
+    await db.collection('products').add({
+      name: product, normName: norm, category,
+      buyPrice, sellPrice, stock: qty, variants: []
+    });
+  }
+
+  closeForm();
+  ['pProduct','pCategory','pSupplier','pMemo','pQty','pBuy','pSell','pPaid'].forEach(id => document.getElementById(id).value = '');
+  loadAll();
+}
+
+async function deletePurchase(id){
+  if(!confirm('এই ক্রয় এন্ট্রিটি মুছে ফেলবেন?')) return;
+  await db.collection('purchases').doc(id).delete();
+  loadAll();
+}
+</script>
+</body>
+</html>

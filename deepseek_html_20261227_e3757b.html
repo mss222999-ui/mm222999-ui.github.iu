@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Station Shop POS</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="wrap" id="loginScreen">
+  <div class="card" style="max-width:420px;margin:50px auto">
+    <h3 style="text-align:center;color:var(--accent)">স্টেশন দোকান POS — লগইন</h3>
+    <input id="email" placeholder="Email / ইমেইল">
+    <input id="password" type="password" placeholder="Password / পাসওয়ার্ড">
+    <button class="btn" style="width:100%" onclick="login()">লগইন করুন</button>
+    <p id="loginMsg" style="color:var(--danger);font-size:13px;text-align:center"></p>
+  </div>
+</div>
+
+<!-- DASHBOARD -->
+<div class="wrap hidden" id="dashScreen">
+  <div class="topbar">
+    <h2>স্টেশন দোকান POS</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <button class="btn small danger" onclick="logout()">লগআউট</button>
+    </div>
+  </div>
+  <p id="who" style="font-size:13px;color:var(--muted)"></p>
+  <div class="menu-grid">
+    <a class="menu-tile" href="pos.html"><h3>🧾 বিক্রি (POS)</h3></a>
+    <a class="menu-tile" href="products.html"><h3>📦 প্রোডাক্ট ও স্টক</h3></a>
+    <a class="menu-tile" href="services.html"><h3>🛠️ সার্ভিস ও কনজাম্পশন</h3></a>
+    <a class="menu-tile" href="purchases.html"><h3>📥 স্টক ক্রয়</h3></a>
+    <a class="menu-tile" href="dues.html"><h3>💰 বাকির খাতা</h3></a>
+    <a class="menu-tile" href="income-expense.html"><h3>📊 আয় ও খরচ</h3></a>
+    <a class="menu-tile" href="reports.html"><h3>📈 রিপোর্ট</h3></a>
+    <a class="menu-tile" href="backup.html"><h3>💾 ব্যাকআপ ও রিস্টোর</h3></a>
+    <a class="menu-tile" href="settings.html"><h3>⚙️ সেটিংস</h3></a>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+function login(){
+  const email = document.getElementById('email').value.trim();
+  const pass = document.getElementById('password').value;
+  document.getElementById('loginMsg').innerText = '';
+  if(!email || !pass){ document.getElementById('loginMsg').innerText = 'ইমেইল ও পাসওয়ার্ড দিন'; return; }
+  auth.signInWithEmailAndPassword(email, pass).catch(e => { document.getElementById('loginMsg').innerText = e.message; });
+}
+function logout(){ auth.signOut(); }
+
+auth.onAuthStateChanged(u => {
+  if(u){
+    document.getElementById('loginScreen').classList.add('hidden');
+    document.getElementById('dashScreen').classList.remove('hidden');
+    document.getElementById('who').innerText = 'লগইন: ' + u.email;
+  } else {
+    document.getElementById('loginScreen').classList.remove('hidden');
+    document.getElementById('dashScreen').classList.add('hidden');
+  }
+});
+</script>
+</body>
+</html>

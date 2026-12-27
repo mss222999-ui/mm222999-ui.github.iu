@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backup & Restore - Station Shop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h2>ব্যাকআপ ও রিস্টোর</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <a class="btn small" href="index.html">ড্যাশবোর্ড</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>📥 ব্যাকআপ ডাউনলোড</h3>
+    <p style="font-size:13px;color:var(--muted);line-height:1.6">
+      আপনার সব ডাটা (প্রোডাক্ট, বিক্রি, ক্রয়, আয়, খরচ, বাকি, সার্ভিস, সেটিংস) একটি JSON ফাইলে সেভ হবে।
+    </p>
+    <button class="btn" onclick="downloadBackup()">ব্যাকআপ ডাউনলোড করুন</button>
+  </div>
+
+  <div class="card">
+    <h3>📤 পুরনো ব্যাকআপ রিস্টোর</h3>
+    <p style="font-size:13px;color:var(--muted);line-height:1.6">
+      আপনার পুরনো <b>STUDIO_CK_Backup_...json</b> ফাইল সিলেক্ট করুন। প্রোডাক্ট, বিক্রি ও ক্রয় ডাটা নতুন সিস্টেমে চলে আসবে।
+    </p>
+    <input type="file" id="restoreFile" accept=".json" onchange="previewRestore()">
+    <div id="previewInfo" style="font-size:13px;margin-top:8px;color:var(--accent)"></div>
+    <button class="btn warn" style="margin-top:10px" onclick="confirmRestore()">রিস্টোর শুরু করুন</button>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+let parsedData = null;
+
+requireAuth(() => {});
+
+async function downloadBackup(){
+  const cols = ['products','sales','purchases','services','expenses','incomes','dues','settings','stockLogs'];
+  const backup = {};
+  for(const c of cols){
+    const snap = await db.collection(c).get();
+    backup[c] = snap.docs.map(d => ({ id:d.id, ...d.data() }));
+  }
+  const blob = new Blob([JSON.stringify(backup, null, 2)], { type:'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `STUDIO_CK_Backup_${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+}
+
+async function previewRestore(){
+  const file = document.getElementById('restoreFile').files[0];
+  const info = document.getElementById('previewInfo');
+  if(!file){ info.innerText=''; parsedData = null; return; }
+  try {
+    const text = await file.text();
+    parsedData = JSON.parse(text);
+    const sales = parsedData.sales || [];
+    const purchases = parsedData.purchases || [];
+    info.innerText = `ফাইলে পাওয়া গেছে: বিক্রি ${sales.length}টি, ক্রয় ${purchases.length}টি`;
+  } catch(e){
+    info.innerText = '❌ ফাইল পড়া যায়নি: ' + e.message;
+    parsedData = null;
+  }
+}
+
+async function confirmRestore(){
+  if(!parsedData){ alert('আগে একটি JSON ফাইল সিলেক্ট করুন'); return; }
+  const sales = parsedData.sales || [];
+  const purchases = parsedData.purchases || [];
+  if(!sales.length && !purchases.length){ alert('ফাইলে sales বা purchases নেই!'); return; }
+
+  const map = {};
+  purchases.forEach(p => {
+    const key = normalizeName(p.product);
+    if(!key) return;
+    if(!map[key]) map[key] = {
+      name:(p.product||'').trim(), category:p.category||'অন্যান্য',
+      buyPrice:0, sellPrice:0, stock:0, variants:[]
+    };
+    map[key].buyPrice = Number(p.buyPrice)||map[key].buyPrice;
+    map[key].sellPrice = Number(p.sellPrice)||map[key].sellPrice;
+    map[key].stock += Number(p.qty)||0;
+    if(p.category) map[key].category = p.category;
+  });
+  sales.forEach(s => {
+    const key = normalizeName(s.product);
+    if(map[key]) map[key].stock -= Number(s.qty)||0;
+  });
+
+  const productCount = Object.keys(map).length;
+  if(!confirm(`রিস্টোর প্রিভিউ:\nপ্রোডাক্ট: ${productCount}টি\nবিক্রি: ${sales.length}টি\nক্রয়: ${purchases.length}টি\n\nএগিয়ে যাবেন?`)) return;
+
+  const ops = [];
+  for(const key in map){
+    ops.push({ col:'products', id:null, data:{ ...map[key], normName:key, restored:true } });
+  }
+  purchases.forEach(p => {
+    ops.push({ col:'purchases', id:p.id||null, data:{
+      id:p.id, date:p.date, time:p.time, memo:p.memo||'',
+      product:p.product, category:p.category||'অন্যান্য',
+      supplier:p.supplier||'', qty:Number(p.qty)||0,
+      buyPrice:Number(p.buyPrice)||0, sellPrice:Number(p.sellPrice)||0,
+      total:Number(p.total)||0, restored:true
+    }});
+  });
+  sales.forEach(s => {
+    ops.push({ col:'sales', id:s.id||null, data:{
+      id:s.id, date:s.date, time:s.time,
+      customer:s.customer||'সাধারণ ক্রেতা', product:s.product,
+      qty:Number(s.qty)||0, price:Number(s.price)||0,
+      total:Number(s.total)||0, cogsTotal:Number(s.cogsTotal)||0,
+      unitCostAtSale:Number(s.unitCostAtSale)||0,
+      costSnapshotSource:s.costSnapshotSource||'', restored:true
+    }});
+  });
+
+  const CHUNK = 450;
+  for(let i = 0; i < ops.length; i += CHUNK){
+    const batch = db.batch();
+    ops.slice(i, i+CHUNK).forEach(op => {
+      const ref = op.id ? db.collection(op.col).doc(op.id) : db.collection(op.col).doc();
+      batch.set(ref, op.data, { merge:true });
+    });
+    await batch.commit();
+  }
+
+  alert('✅ রিস্টোর সম্পন্ন! এখন Products পেজে গিয়ে "রিস্টোর ডাটা থেকে প্রোডাক্ট তৈরি করুন" চাপুন।');
+  document.getElementById('restoreFile').value = '';
+  document.getElementById('previewInfo').innerText = '';
+  parsedData = null;
+}
+</script>
+</body>
+</html>

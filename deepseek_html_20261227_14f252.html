@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Income & Expense - Station Shop</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .tabs { display:flex; gap:6px; margin-bottom:10px; }
+  .tab { flex:1; padding:8px; text-align:center; border-radius:7px; cursor:pointer; background:#333; font-size:13px; }
+  .tab.active { background:var(--accent); color:#fff; font-weight:bold; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h2>আয় ও খরচ</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <a class="btn small" href="index.html">ড্যাশবোর্ড</a>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" id="tabIncome" onclick="setTab('income')">অন্যান্য আয়</div>
+    <div class="tab" id="tabExpense" onclick="setTab('expense')">খরচ</div>
+  </div>
+
+  <div class="card">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px">
+      <input id="date" type="date">
+      <input id="source" placeholder="উৎস / খরচের খাত">
+      <input id="amount" type="number" placeholder="টাকার পরিমাণ">
+      <select id="method">
+        <option value="cash">নগদ</option>
+        <option value="bkash">বিকাশ</option>
+        <option value="nagad">নগদ (Nagad)</option>
+        <option value="rocket">রকেট</option>
+        <option value="islami">ইসলামী ব্যাংক</option>
+        <option value="bank">ব্যাংক</option>
+      </select>
+      <input id="note" placeholder="বিবরণ (ঐচ্ছিক)">
+    </div>
+    <button class="btn" onclick="addEntry()">+ যোগ করুন</button>
+  </div>
+
+  <div class="card">
+    <input id="filterDate" type="date" onchange="renderList()">
+    <button class="btn small" onclick="document.getElementById('filterDate').value='';renderList()">সব দেখুন</button>
+    <table>
+      <thead>
+        <tr><th>তারিখ</th><th>উৎস/খাত</th><th>বিবরণ</th><th>মাধ্যম</th><th>টাকা</th><th>অ্যাকশন</th></tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div style="margin-top:10px;font-weight:bold">মোট: ৳<span id="total">0</span></div>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+let tab = 'income';
+
+requireAuth(() => { setTab('income'); });
+
+function setTab(t){
+  tab = t;
+  document.getElementById('tabIncome').classList.toggle('active', t === 'income');
+  document.getElementById('tabExpense').classList.toggle('active', t === 'expense');
+  document.getElementById('source').placeholder = t === 'income'
+    ? 'উৎস (যেমন: কমিশন, ধার আদায়)' : 'খরচের খাত (যেমন: ভাড়া, বিল)';
+  renderList();
+}
+
+async function addEntry(){
+  const date = document.getElementById('date').value || new Date().toISOString().slice(0,10);
+  const source = document.getElementById('source').value.trim();
+  const amount = Number(document.getElementById('amount').value)||0;
+  const method = document.getElementById('method').value;
+  const note = document.getElementById('note').value.trim();
+  if(!source || !amount){ alert('উৎস/খাত ও টাকার পরিমাণ দিন'); return; }
+
+  const col = tab === 'income' ? 'incomes' : 'expenses';
+  await db.collection(col).add({
+    date, source, amount, method, note,
+    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+  });
+
+  ['source','amount','note'].forEach(id => document.getElementById(id).value = '');
+  renderList();
+}
+
+async function renderList(){
+  const col = tab === 'income' ? 'incomes' : 'expenses';
+  const snap = await db.collection(col).orderBy('createdAt','desc').get();
+  const filterDate = document.getElementById('filterDate').value;
+  const tbody = document.getElementById('tbody');
+  tbody.innerHTML = '';
+  let total = 0;
+
+  snap.forEach(d => {
+    const x = d.data();
+    if(filterDate && x.date !== filterDate) return;
+    total += Number(x.amount)||0;
+    const tr = document.createElement('tr');
+    tr.innerHTML = `
+      <td>${x.date||''}</td>
+      <td>${x.source||''}</td>
+      <td>${x.note||''}</td>
+      <td>${x.method||''}</td>
+      <td>৳${x.amount||0}</td>
+      <td><button class="btn small danger" onclick="deleteEntry('${col}','${d.id}')">ডিলিট</button></td>`;
+    tbody.appendChild(tr);
+  });
+  document.getElementById('total').innerText = total;
+}
+
+async function deleteEntry(col, id){
+  if(!confirm('মুছে ফেলবেন?')) return;
+  await db.collection(col).doc(id).delete();
+  renderList();
+}
+
+window.addEventListener('load', () => {
+  document.getElementById('date').value = new Date().toISOString().slice(0,10);
+});
+</script>
+</body>
+</html>

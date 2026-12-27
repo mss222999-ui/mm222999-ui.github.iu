@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POS - Station Shop</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .grid2 { display:grid; grid-template-columns:1.2fr 1fr; gap:12px; }
+  @media(max-width:800px){ .grid2{ grid-template-columns:1fr; } }
+  .tabs { display:flex; gap:6px; margin-bottom:8px; }
+  .tab { flex:1; padding:8px; text-align:center; border-radius:7px; cursor:pointer; background:#333; font-size:13px; }
+  .tab.active { background:var(--accent); color:#fff; font-weight:bold; }
+  .product-item { display:flex; justify-content:space-between; align-items:center; padding:8px; border-bottom:1px solid #333; cursor:pointer; }
+  .product-item:hover { background:#2a2a2a; }
+  .cart-item { display:flex; justify-content:space-between; align-items:center; padding:6px 0; border-bottom:1px dashed #444; font-size:13px; }
+  .totals { margin-top:10px; font-size:15px; }
+  .totals div { display:flex; justify-content:space-between; padding:3px 0; }
+  .grand { font-size:18px; font-weight:bold; color:var(--accent); }
+  #receiptPrint { display:none; }
+  @media print {
+    body * { visibility:hidden; }
+    #receiptPrint, #receiptPrint * { visibility:visible; }
+    #receiptPrint { position:absolute; left:0; top:0; width:80mm; padding:5mm; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h2>বিক্রি (POS)</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <a class="btn small" href="index.html">ড্যাশবোর্ড</a>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div>
+      <div class="card">
+        <div class="tabs">
+          <div class="tab active" id="tabProducts" onclick="setMode('product')">প্রোডাক্ট</div>
+          <div class="tab" id="tabServices" onclick="setMode('service')">সার্ভিস</div>
+        </div>
+        <input id="search" placeholder="সার্চ / নাম" oninput="renderPicker()">
+        <div id="picker" style="max-height:55vh;overflow:auto"></div>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <input id="customer" placeholder="কাস্টমারের নাম (ঐচ্ছিক)">
+        <div id="cart" style="max-height:35vh;overflow:auto"></div>
+        <div class="totals">
+          <div><span>সাবটোটাল</span><span id="subtotal">0</span></div>
+          <div><span>ডিসকাউন্ট</span><input id="discount" type="number" value="0" style="width:80px" oninput="calcTotals()"></div>
+          <div class="grand"><span>মোট</span><span id="grand">0</span></div>
+          <div>
+            <span>পেমেন্ট</span>
+            <select id="payMethod" onchange="calcTotals()">
+              <option value="cash">নগদ</option>
+              <option value="bkash">বিকাশ</option>
+              <option value="nagad">নগদ (Nagad)</option>
+              <option value="rocket">রকেট</option>
+              <option value="islami">ইসলামী ব্যাংক</option>
+              <option value="card">কার্ড</option>
+              <option value="due">বাকি</option>
+            </select>
+          </div>
+          <div><span>পরিশোধ</span><input id="paid" type="number" placeholder="0" oninput="calcTotals()"></div>
+        </div>
+        <button class="btn" style="width:100%;margin-top:10px" onclick="completeSale()">✅ বিক্রি সম্পন্ন</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="receiptPrint">
+  <h3 style="text-align:center;margin:0" id="rShop">STUDIO CK</h3>
+  <div style="text-align:center;font-size:11px">স্টেশন দোকান</div>
+  <hr>
+  <div style="font-size:11px">
+    Invoice: <span id="rInv"></span><br>
+    তারিখ: <span id="rDate"></span><br>
+    কাস্টমার: <span id="rCust"></span>
+  </div>
+  <hr>
+  <table style="width:100%;font-size:11px" id="rItems"></table>
+  <hr>
+  <div style="font-size:12px">
+    <div style="display:flex;justify-content:space-between"><span>সাবটোটাল</span><span id="rSub"></span></div>
+    <div style="display:flex;justify-content:space-between"><span>ডিসকাউন্ট</span><span id="rDisc"></span></div>
+    <div style="display:flex;justify-content:space-between;font-weight:bold"><span>মোট</span><span id="rGrand"></span></div>
+    <div style="display:flex;justify-content:space-between"><span>পরিশোধ</span><span id="rPaid"></span></div>
+    <div style="display:flex;justify-content:space-between"><span>বাকি</span><span id="rDue"></span></div>
+  </div>
+  <hr>
+  <div style="text-align:center;font-size:10px">ধন্যবাদ! আবার আসবেন।</div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+let products = [], services = [], cart = [], mode = 'product';
+
+requireAuth(() => loadData());
+
+async function loadData(){
+  const pSnap = await db.collection('products').get();
+  products = pSnap.docs.map(d => ({ id:d.id, ...d.data() }));
+  const sSnap = await db.collection('services').get();
+  services = sSnap.docs.map(d => ({ id:d.id, ...d.data() }));
+  renderPicker();
+}
+
+function setMode(m){
+  mode = m;
+  document.getElementById('tabProducts').classList.toggle('active', m === 'product');
+  document.getElementById('tabServices').classList.toggle('active', m === 'service');
+  renderPicker();
+}
+
+function renderPicker(){
+  const q = (document.getElementById('search').value||'').toLowerCase();
+  const arr = mode === 'product' ? products : services;
+  const picker = document.getElementById('picker');
+  picker.innerHTML = '';
+  arr.filter(x => (x.name||'').toLowerCase().includes(q)).forEach(x => {
+    const div = document.createElement('div');
+    div.className = 'product-item';
+    div.innerHTML = `<div><b>${x.name}</b><br><small style="color:var(--muted)">${x.category||''} • স্টক: ${x.stock ?? '-'}</small></div>
+      <div>৳${x.sellPrice||0}</div>`;
+    div.onclick = () => addToCart(x);
+    picker.appendChild(div);
+  });
+}
+
+function addToCart(item){
+  let variant = '';
+  if(mode === 'product' && item.variants && item.variants.length){
+    variant = prompt('ভ্যারিয়েন্ট নির্বাচন করুন: ' + item.variants.join(', '));
+    if(!variant) return;
+    if(!item.variants.includes(variant)){ alert('সঠিক ভ্যারিয়েন্ট দিন'); return; }
+  }
+  const existing = cart.find(c => c.id === item.id && c.type === mode && (c.variant||'') === variant);
+  if(existing) existing.qty++;
+  else cart.push({
+    id:item.id, type:mode, variant,
+    name: variant ? `${item.name} (${variant})` : item.name,
+    price: Number(item.sellPrice)||0,
+    buyPrice: Number(item.buyPrice)||0,
+    qty:1
+  });
+  renderCart();
+}
+
+function renderCart(){
+  const el = document.getElementById('cart');
+  el.innerHTML = '';
+  cart.forEach((c,i) => {
+    const tag = c.type === 'product' ? '📦 P' : '🛠️ S';
+    const row = document.createElement('div');
+    row.className = 'cart-item';
+    row.innerHTML = `<span><b>${tag}</b> ${c.name}</span>
+      <span><input type="number" value="${c.qty}" min="1" style="width:55px" onchange="changeQty(${i},this.value)">
+      × ৳${c.price} = ৳${c.qty*c.price}
+      <button class="btn small danger" onclick="removeCart(${i})">×</button></span>`;
+    el.appendChild(row);
+  });
+  calcTotals();
+}
+function changeQty(i, val){ cart[i].qty = Math.max(1, Number(val)||1); renderCart(); }
+function removeCart(i){ cart.splice(i,1); renderCart(); }
+
+function calcTotals(){
+  const sub = cart.reduce((s,c) => s + c.qty*c.price, 0);
+  const disc = Number(document.getElementById('discount').value)||0;
+  const grand = Math.max(0, sub - disc);
+  document.getElementById('subtotal').innerText = sub;
+  document.getElementById('grand').innerText = grand;
+  if(document.getElementById('payMethod').value === 'due'){
+    document.getElementById('paid').value = 0;
+    document.getElementById('paid').disabled = true;
+  } else {
+    document.getElementById('paid').disabled = false;
+    if(!document.getElementById('paid').value) document.getElementById('paid').value = grand;
+  }
+}
+
+async function completeSale(){
+  if(!cart.length){ alert('কার্ট খালি!'); return; }
+  const sub = cart.reduce((s,c) => s + c.qty*c.price, 0);
+  const disc = Number(document.getElementById('discount').value)||0;
+  const grand = Math.max(0, sub - disc);
+  const method = document.getElementById('payMethod').value;
+  const paid = method === 'due' ? 0 : (Number(document.getElementById('paid').value)||0);
+  const due = grand - paid;
+  const customer = document.getElementById('customer').value.trim() || 'সাধারণ ক্রেতা';
+
+  const invId = 'INV-' + Math.floor(100000 + Math.random()*900000);
+  const now = new Date();
+  const dateStr = now.toISOString().slice(0,10);
+  const timeStr = now.toLocaleTimeString('bn-BD');
+
+  const saleData = {
+    id: invId, date: dateStr, time: timeStr, customer,
+    items: cart.map(c => ({
+      product:c.name, variant:c.variant||'', type:c.type,
+      qty:c.qty, price:c.price, total:c.qty*c.price, buyPrice:c.buyPrice
+    })),
+    subtotal: sub, discount: disc, total: grand, paid, due, payMethod: method,
+    createdAt: firebase.firestore.FieldValue.serverTimestamp()
+  };
+  await db.collection('sales').doc(invId).set(saleData);
+
+  const batch = db.batch();
+  cart.filter(c => c.type === 'product').forEach(c => {
+    batch.update(db.collection('products').doc(c.id), { stock: firebase.firestore.FieldValue.increment(-c.qty) });
+  });
+  cart.filter(c => c.type === 'service').forEach(c => {
+    const svc = services.find(s => s.id === c.id);
+    if(svc && Array.isArray(svc.consumption)){
+      svc.consumption.forEach(rule => {
+        const needQty = (Number(rule.qtyPerUnit)||0) * c.qty;
+        if(needQty > 0 && rule.productId){
+          batch.update(db.collection('products').doc(rule.productId), { stock: firebase.firestore.FieldValue.increment(-needQty) });
+          db.collection('stockLogs').add({
+            date: dateStr, time: timeStr, productId: rule.productId,
+            qty: -needQty, reason: 'service_consumption', refInvoice: invId,
+            createdAt: firebase.firestore.FieldValue.serverTimestamp()
+          });
+        }
+      });
+    }
+  });
+  await batch.commit();
+
+  if(due > 0){
+    await db.collection('dues').add({
+      invoice:invId, customer, amount:due, paid:0, date:dateStr, time:timeStr,
+      status:'unpaid', payments:[],
+      createdAt: firebase.firestore.FieldValue.serverTimestamp()
+    });
+  }
+
+  showReceipt(saleData);
+  cart = []; renderCart();
+  document.getElementById('customer').value = '';
+  document.getElementById('discount').value = 0;
+  document.getElementById('paid').value = '';
+  loadData();
+}
+
+function showReceipt(s){
+  document.getElementById('rInv').innerText = s.id;
+  document.getElementById('rDate').innerText = s.date + ' ' + s.time;
+  document.getElementById('rCust').innerText = s.customer;
+  const tbl = document.getElementById('rItems');
+  tbl.innerHTML = '<tr><th>আইটেম</th><th>Qty</th><th>দর</th><th>মোট</th></tr>';
+  const prodItems = s.items.filter(it => it.type === 'product');
+  const servItems = s.items.filter(it => it.type === 'service');
+  if(prodItems.length){
+    tbl.innerHTML += '<tr><td colspan="4" style="font-weight:bold;border-top:1px solid #000">প্রোডাক্ট</td></tr>';
+    prodItems.forEach(it => tbl.innerHTML += `<tr><td>${it.product}</td><td>${it.qty}</td><td>${it.price}</td><td>${it.total}</td></tr>`);
+  }
+  if(servItems.length){
+    tbl.innerHTML += '<tr><td colspan="4" style="font-weight:bold;border-top:1px solid #000">সার্ভিস</td></tr>';
+    servItems.forEach(it => tbl.innerHTML += `<tr><td>${it.product}</td><td>${it.qty}</td><td>${it.price}</td><td>${it.total}</td></tr>`);
+  }
+  document.getElementById('rSub').innerText = s.subtotal;
+  document.getElementById('rDisc').innerText = s.discount;
+  document.getElementById('rGrand').innerText = s.total;
+  document.getElementById('rPaid').innerText = s.paid;
+  document.getElementById('rDue').innerText = s.due;
+  const rp = document.getElementById('receiptPrint');
+  rp.style.display = 'block';
+  window.print();
+  rp.style.display = 'none';
+}
+
+window.onload = () => calcTotals();
+</script>
+</body>
+</html>

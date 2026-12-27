@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports & Daily Ledger - Station Shop</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:12px; }
+  .stat { background:var(--card); padding:12px; border-radius:10px; text-align:center; }
+  .stat h4 { margin:0 0 4px; font-size:12px; color:var(--muted); }
+  .stat p { margin:0; font-size:18px; font-weight:bold; color:var(--accent); }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; }
+  .tab { padding:8px 12px; border-radius:7px; cursor:pointer; background:#333; font-size:13px; }
+  .tab.active { background:var(--accent); color:#fff; font-weight:bold; }
+  #printArea { display:none; }
+  @media print {
+    body * { visibility:hidden; }
+    #printArea, #printArea * { visibility:visible; }
+    #printArea { display:block; position:absolute; left:0; top:0; width:210mm; padding:15mm; color:#000; background:#fff; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h2>রিপোর্ট ও ডেইলি লেজার</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <a class="btn small" href="index.html">ড্যাশবোর্ড</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <div>
+        <label style="font-size:12px;color:var(--muted)">শুরুর তারিখ</label>
+        <input id="fromDate" type="date">
+      </div>
+      <div>
+        <label style="font-size:12px;color:var(--muted)">শেষ তারিখ</label>
+        <input id="toDate" type="date">
+      </div>
+    </div>
+    <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap">
+      <button class="btn small" onclick="setToday()">আজ</button>
+      <button class="btn small" onclick="setThisMonth()">এই মাস</button>
+      <button class="btn small" onclick="generateReport()">রিপোর্ট দেখুন</button>
+      <button class="btn small warn" onclick="printFullReport()">🖨️ A4 প্রিন্ট (সব রিপোর্ট)</button>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <div class="tab active" onclick="setTab('daily',this)">ডেইলি লেজার</div>
+    <div class="tab" onclick="setTab('sales',this)">সেলস রিপোর্ট</div>
+    <div class="tab" onclick="setTab('profit',this)">লাভের রিপোর্ট</div>
+    <div class="tab" onclick="setTab('expense',this)">খরচের রিপোর্ট</div>
+    <div class="tab" onclick="setTab('income',this)">আয়ের রিপোর্ট</div>
+    <div class="tab" onclick="setTab('due',this)">বাকির রিপোর্ট</div>
+    <div class="tab" onclick="setTab('duePaid',this)">বাকি আদায়</div>
+    <div class="tab" onclick="setTab('mobile',this)">মোবাইল/রিচার্জ</div>
+    <div class="tab" onclick="setTab('all',this)">সব রিপোর্ট একত্রে</div>
+  </div>
+
+  <div id="reportArea"></div>
+</div>
+
+<div id="printArea"></div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+let tab = 'daily';
+let sales = [], incomes = [], expenses = [], dues = [];
+
+requireAuth(() => loadAllData());
+
+async function loadAllData(){
+  const [s, i, e, d] = await Promise.all([
+    db.collection('sales').get(),
+    db.collection('incomes').get(),
+    db.collection('expenses').get(),
+    db.collection('dues').get()
+  ]);
+  sales = s.docs.map(x => ({ id:x.id, ...x.data() }));
+  incomes = i.docs.map(x => ({ id:x.id, ...x.data() }));
+  expenses = e.docs.map(x => ({ id:x.id, ...x.data() }));
+  dues = d.docs.map(x => ({ id:x.id, ...x.data() }));
+  setToday();
+}
+
+function setToday(){
+  const t = new Date().toISOString().slice(0,10);
+  document.getElementById('fromDate').value = t;
+  document.getElementById('toDate').value = t;
+  generateReport();
+}
+
+function setThisMonth(){
+  const now = new Date();
+  const m = now.toISOString().slice(0,7);
+  document.getElementById('fromDate').value = m + '-01';
+  const last = new Date(now.getFullYear(), now.getMonth()+1, 0).toISOString().slice(0,10);
+  document.getElementById('toDate').value = last;
+  generateReport();
+}
+
+function setTab(t, el){
+  tab = t;
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  el.classList.add('active');
+  generateReport();
+}
+
+function inRange(date){
+  const f = document.getElementById('fromDate').value;
+  const to = document.getElementById('toDate').value;
+  if(!f && !to) return true;
+  return (!f || date >= f) && (!to || date <= to);
+}
+
+function generateReport(){
+  const area = document.getElementById('reportArea');
+  if(tab === 'daily') renderDaily(area);
+  else if(tab === 'sales') renderSales(area);
+  else if(tab === 'profit') renderProfit(area);
+  else if(tab === 'expense') renderExpense(area);
+  else if(tab === 'income') renderIncome(area);
+  else if(tab === 'due') renderDue(area);
+  else if(tab === 'duePaid') renderDuePaid(area);
+  else if(tab === 'mobile') renderMobile(area);
+  else if(tab === 'all') renderAll(area);
+}
+
+function renderDaily(area){
+  const fSales = sales.filter(s => inRange(s.date));
+  const fInc = incomes.filter(x => inRange(x.date));
+  const fExp = expenses.filter(x => inRange(x.date));
+
+  let prodSale = 0, servSale = 0, legacySale = 0;
+  fSales.forEach(s => {
+    if(s.items){
+      s.items.forEach(it => {
+        if(it.type === 'product') prodSale += Number(it.total)||0;
+        else servSale += Number(it.total)||0;
+      });
+    } else legacySale += Number(s.total)||0;
+  });
+  const totalSale = prodSale + servSale + legacySale;
+  const otherIncome = fInc.reduce((a,b) => a + (Number(b.amount)||0), 0);
+  const totalExpense = fExp.reduce((a,b) => a + (Number(b.amount)||0), 0);
+  const dueCollected = fInc.filter(x => x.source === 'বাকি আদায়').reduce((a,b) => a + (Number(b.amount)||0), 0);
+
+  area.innerHTML = `<div class="stats">
+    <div class="stat"><h4>প্রোডাক্ট বিক্রি</h4><p>৳${prodSale}</p></div>
+    <div class="stat"><h4>সার্ভিস বিক্রি</h4><p>৳${servSale}</p></div>
+    <div class="stat"><h4>মোট বিক্রি</h4><p>৳${totalSale}</p></div>
+    <div class="stat"><h4>অন্যান্য আয়</h4><p>৳${otherIncome}</p></div>
+    <div class="stat"><h4>মোট খরচ</h4><p>৳${totalExpense}</p></div>
+    <div class="stat"><h4>বাকি আদায়</h4><p>৳${dueCollected}</p></div>
+    <div class="stat"><h4>নিট ক্যাশ</h4><p>৳${totalSale + otherIncome - totalExpense}</p></div>
+  </div>`;
+}
+
+function renderSales(area){
+  const f = sales.filter(s => inRange(s.date));
+  let rows = '';
+  f.forEach(s => {
+    if(s.items){
+      s.items.forEach(it => {
+        rows += `<tr><td>${s.date}</td><td>${s.time||''}</td><td>${s.customer||''}</td>
+          <td>${it.type === 'product' ? 'প্রোডাক্ট' : 'সার্ভিস'}</td>
+          <td>${it.product}</td><td>${it.qty}</td><td>৳${it.price}</td><td>৳${it.total}</td></tr>`;
+      });
+    } else {
+      rows += `<tr><td>${s.date}</td><td>${s.time||''}</td><td>${s.customer||''}</td>
+        <td>—</td><td>${s.product||''}</td><td>${s.qty||1}</td>
+        <td>৳${s.price||0}</td><td>৳${s.total||0}</td></tr>`;
+    }
+  });
+  area.innerHTML = `<div class="card"><h3>সেলস রিপোর্ট</h3><table>
+    <thead><tr><th>তারিখ</th><th>সময়</th><th>কাস্টমার</th><th>ধরন</th><th>আইটেম</th><th>Qty</th><th>দর</th><th>মোট</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="8">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderProfit(area){
+  const f = sales.filter(s => inRange(s.date));
+  const map = {};
+  f.forEach(s => {
+    const items = s.items || [{ product:s.product, qty:s.qty||1, price:s.price||0, total:s.total||0, buyPrice:s.unitCostAtSale||0, type:'product' }];
+    items.forEach(it => {
+      const key = it.product;
+      if(!map[key]) map[key] = { qty:0, sell:0, cost:0 };
+      map[key].qty += Number(it.qty)||0;
+      map[key].sell += Number(it.total)||0;
+      map[key].cost += (Number(it.buyPrice)||0) * (Number(it.qty)||0);
+    });
+  });
+  let rows = '';
+  Object.keys(map).forEach(k => {
+    const m = map[k];
+    const profit = m.sell - m.cost;
+    rows += `<tr><td>${k}</td><td>${m.qty}</td><td>৳${m.sell}</td><td>৳${m.cost}</td><td>৳${profit}</td></tr>`;
+  });
+  area.innerHTML = `<div class="card"><h3>লাভের রিপোর্ট (প্রতি প্রোডাক্ট)</h3><table>
+    <thead><tr><th>প্রোডাক্ট</th><th>বিক্রি Qty</th><th>বিক্রি মূল্য</th><th>ক্রয় খরচ</th><th>লাভ</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="5">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderExpense(area){
+  const f = expenses.filter(x => inRange(x.date));
+  const rows = f.map(x => `<tr><td>${x.date}</td><td>${x.source||''}</td><td>${x.note||''}</td><td>৳${x.amount||0}</td></tr>`).join('');
+  area.innerHTML = `<div class="card"><h3>খরচের রিপোর্ট</h3><table>
+    <thead><tr><th>তারিখ</th><th>খাত</th><th>বিবরণ</th><th>টাকা</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="4">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderIncome(area){
+  const f = incomes.filter(x => inRange(x.date));
+  const rows = f.map(x => `<tr><td>${x.date}</td><td>${x.source||''}</td><td>${x.note||''}</td><td>৳${x.amount||0}</td></tr>`).join('');
+  area.innerHTML = `<div class="card"><h3>আয়ের রিপোর্ট</h3><table>
+    <thead><tr><th>তারিখ</th><th>উৎস</th><th>বিবরণ</th><th>টাকা</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="4">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderDue(area){
+  const f = dues.filter(x => inRange(x.date));
+  const rows = f.map(x => {
+    const rem = (Number(x.amount)||0) - (Number(x.paid)||0);
+    return `<tr><td>${x.date}</td><td>${x.customer||''}</td><td>৳${x.amount||0}</td><td>৳${x.paid||0}</td><td>৳${rem}</td></tr>`;
+  }).join('');
+  area.innerHTML = `<div class="card"><h3>বাকির রিপোর্ট</h3><table>
+    <thead><tr><th>তারিখ</th><th>কাস্টমার</th><th>মোট বাকি</th><th>পরিশোধ</th><th>বকেয়া</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="5">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderDuePaid(area){
+  const f = dues.filter(x => inRange(x.date) && (x.payments||[]).length);
+  let rows = '';
+  f.forEach(x => {
+    (x.payments||[]).forEach(p => {
+      rows += `<tr><td>${p.date}</td><td>${x.customer||''}</td><td>৳${p.amount||0}</td><td>${p.method||''}</td></tr>`;
+    });
+  });
+  area.innerHTML = `<div class="card"><h3>বাকি আদায়ের রিপোর্ট</h3><table>
+    <thead><tr><th>তারিখ</th><th>কাস্টমার</th><th>আদায়</th><th>মাধ্যম</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="4">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderMobile(area){
+  const f = sales.filter(s => inRange(s.date) && ['bkash','nagad','rocket','islami'].includes(s.payMethod));
+  const rows = f.map(s => `<tr><td>${s.date}</td><td>${s.id}</td><td>${s.payMethod}</td><td>৳${s.total||0}</td></tr>`).join('');
+  area.innerHTML = `<div class="card"><h3>মোবাইল/রিচার্জ ও ব্যাংক লেনদেন</h3><table>
+    <thead><tr><th>তারিখ</th><th>ইনভয়েস</th><th>মাধ্যম</th><th>টাকা</th></tr></thead>
+    <tbody>${rows || '<tr><td colspan="4">কোনো ডাটা নেই</td></tr>'}</tbody></table></div>`;
+}
+
+function renderAll(area){
+  const wrap = document.createElement('div');
+  const oldTab = tab;
+  ['daily','sales','profit','expense','income','due','duePaid','mobile'].forEach(t => {
+    const temp = document.createElement('div');
+    tab = t;
+    if(t === 'daily') renderDaily(temp);
+    else if(t === 'sales') renderSales(temp);
+    else if(t === 'profit') renderProfit(temp);
+    else if(t === 'expense') renderExpense(temp);
+    else if(t === 'income') renderIncome(temp);
+    else if(t === 'due') renderDue(temp);
+    else if(t === 'duePaid') renderDuePaid(temp);
+    else if(t === 'mobile') renderMobile(temp);
+    wrap.appendChild(temp);
+  });
+  tab = oldTab;
+  area.innerHTML = '';
+  area.appendChild(wrap);
+}
+
+function printFullReport(){
+  const pa = document.getElementById('printArea');
+  const oldTab = tab;
+  tab = 'all';
+  const temp = document.createElement('div');
+  renderAll(temp);
+  tab = oldTab;
+  pa.innerHTML = temp.innerHTML;
+  pa.style.display = 'block';
+  window.print();
+  pa.style.display = 'none';
+}
+</script>
+</body>
+</html>

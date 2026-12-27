@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products & Stock - Station Shop</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <h2>প্রোডাক্ট ও স্টক</h2>
+    <div>
+      <button class="btn small" onclick="toggleTheme()">🌙</button>
+      <a class="btn small" href="index.html">ড্যাশবোর্ড</a>
+      <button class="btn" onclick="openForm()">+ নতুন প্রোডাক্ট</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <input id="search" placeholder="সার্চ (নাম / ক্যাটাগরি)" oninput="renderList()">
+    <button class="btn small" onclick="buildFromRestore()">রিস্টোর ডাটা থেকে প্রোডাক্ট তৈরি করুন</button>
+    <button class="btn small danger" onclick="clearAllProducts()">সব প্রোডাক্ট মুছুন</button>
+  </div>
+
+  <div class="card">
+    <table>
+      <thead>
+        <tr><th>ছবি</th><th>নাম</th><th>ক্যাটাগরি</th><th>ক্রয়</th><th>বিক্রয়</th><th>স্টক</th><th>ভ্যারিয়েন্ট</th><th>অ্যাকশন</th></tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="modal hidden" id="formModal">
+  <div class="modal-box">
+    <h3 id="formTitle">নতুন প্রোডাক্ট</h3>
+    <input id="pName" placeholder="নাম (যেমন: Fresh Math khata)">
+    <input id="pCategory" placeholder="ক্যাটাগরি (Stationery, Electric...)">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+      <input id="pBuy" type="number" placeholder="ক্রয়মূল্য">
+      <input id="pSell" type="number" placeholder="বিক্রয়মূল্য">
+    </div>
+    <input id="pStock" type="number" placeholder="স্টক (পিস)">
+    <input id="pVariants" placeholder="ভ্যারিয়েন্ট (কমা দিয়ে: 32, 35, 55)">
+    <label style="font-size:12px;color:var(--muted)">প্রোডাক্টের ছবি (ঐচ্ছিক)</label>
+    <input type="file" id="pImage" accept="image/*">
+    <img id="pImagePreview" style="max-width:100%;max-height:120px;margin-top:6px;display:none;border-radius:8px">
+    <div style="text-align:right;margin-top:10px">
+      <button class="btn danger small" onclick="closeForm()">বাতিল</button>
+      <button class="btn small" onclick="saveProduct()">সেভ</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-storage-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/common.js"></script>
+<script>
+let products = [], editingId = null;
+
+requireAuth(() => loadProducts());
+
+async function loadProducts(){
+  const snap = await db.collection('products').get();
+  products = snap.docs.map(d => ({ id:d.id, ...d.data() }));
+  renderList();
+}
+
+function renderList(){
+  const q = (document.getElementById('search').value||'').toLowerCase();
+  const tbody = document.getElementById('tbody');
+  tbody.innerHTML = '';
+  products.filter(p => (p.name||'').toLowerCase().includes(q) || (p.category||'').toLowerCase().includes(q))
+    .forEach(p => {
+      const low = (Number(p.stock)||0) <= 3;
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>${p.image ? `<img src="${p.image}" style="width:40px;height:40px;object-fit:cover;border-radius:6px">` : '—'}</td>
+        <td>${p.name||''}</td>
+        <td>${p.category||''}</td>
+        <td>${p.buyPrice||0}</td>
+        <td>${p.sellPrice||0}</td>
+        <td>${p.stock||0} ${low ? '<span class="badge-low">কম</span>' : '<span class="badge-ok">OK</span>'}</td>
+        <td>${(p.variants||[]).map(v=>`<span class="variant-chip">${v}</span>`).join('')}</td>
+        <td>
+          <button class="btn small" onclick="openForm('${p.id}')">এডিট</button>
+          <button class="btn small danger" onclick="deleteProduct('${p.id}')">ডিলিট</button>
+        </td>`;
+      tbody.appendChild(tr);
+    });
+}
+
+function openForm(id){
+  editingId = id || null;
+  document.getElementById('formModal').classList.remove('hidden');
+  document.getElementById('pImage').value = '';
+  const prev = document.getElementById('pImagePreview');
+  prev.style.display = 'none'; prev.src = '';
+  if(id){
+    const p = products.find(x => x.id === id);
+    document.getElementById('formTitle').innerText = 'এডিট প্রোডাক্ট';
+    document.getElementById('pName').value = p.name||'';
+    document.getElementById('pCategory').value = p.category||'';
+    document.getElementById('pBuy').value = p.buyPrice||'';
+    document.getElementById('pSell').value = p.sellPrice||'';
+    document.getElementById('pStock').value = p.stock||'';
+    document.getElementById('pVariants').value = (p.variants||[]).join(', ');
+    if(p.image){ prev.src = p.image; prev.style.display = 'block'; }
+  } else {
+    document.getElementById('formTitle').innerText = 'নতুন প্রোডাক্ট';
+    ['pName','pCategory','pBuy','pSell','pStock','pVariants'].forEach(x => document.getElementById(x).value = '');
+  }
+}
+function closeForm(){ document.getElementById('formModal').classList.add('hidden'); }
+
+async function saveProduct(){
+  const name = document.getElementById('pName').value.trim();
+  if(!name){ alert('নাম দিন'); return; }
+
+  let imageUrl = '';
+  const fileInput = document.getElementById('pImage');
+  if(fileInput.files && fileInput.files[0]){
+    try { imageUrl = await uploadImage(fileInput.files[0], 'products'); }
+    catch(e){ alert('ছবি আপলোড ব্যর্থ: ' + e.message); return; }
+  }
+
+  const data = {
+    name,
+    normName: normalizeName(name),
+    category: document.getElementById('pCategory').value.trim() || 'অন্যান্য',
+    buyPrice: Number(document.getElementById('pBuy').value)||0,
+    sellPrice: Number(document.getElementById('pSell').value)||0,
+    stock: Number(document.getElementById('pStock').value)||0,
+    variants: document.getElementById('pVariants').value.split(',').map(s=>s.trim()).filter(Boolean),
+    updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+  };
+  if(imageUrl) data.image = imageUrl;
+
+  if(editingId) await db.collection('products').doc(editingId).update(data);
+  else {
+    data.createdAt = firebase.firestore.FieldValue.serverTimestamp();
+    await db.collection('products').add(data);
+  }
+  closeForm(); loadProducts();
+}
+
+async function deleteProduct(id){
+  if(!confirm('এই প্রোডাক্টটি মুছে ফেলবেন?')) return;
+  await db.collection('products').doc(id).delete();
+  loadProducts();
+}
+
+async function clearAllProducts(){
+  if(!confirm('সব প্রোডাক্ট মুছে ফেলবেন?')) return;
+  const snap = await db.collection('products').get();
+  const batch = db.batch();
+  snap.docs.forEach(d => batch.delete(d.ref));
+  await batch.commit();
+  loadProducts();
+}
+
+async function buildFromRestore(){
+  if(!confirm('রিস্টোর করা purchases ও sales থেকে প্রোডাক্ট তৈরি হবে। এগিয়ে যাবেন?')) return;
+  const purSnap = await db.collection('purchases').get();
+  const salesSnap = await db.collection('sales').get();
+  const map = {};
+  purSnap.docs.forEach(d => {
+    const p = d.data();
+    const key = normalizeName(p.product);
+    if(!key) return;
+    if(!map[key]) map[key] = { name:(p.product||'').trim(), category:p.category||'অন্যান্য', buyPrice:0, sellPrice:0, stock:0, variants:[] };
+    map[key].buyPrice = Number(p.buyPrice)||map[key].buyPrice;
+    map[key].sellPrice = Number(p.sellPrice)||map[key].sellPrice;
+    map[key].stock += Number(p.qty)||0;
+    if(p.category) map[key].category = p.category;
+  });
+  salesSnap.docs.forEach(d => {
+    const s = d.data();
+    const key = normalizeName(s.product);
+    if(map[key]) map[key].stock -= Number(s.qty)||0;
+  });
+  const batch = db.batch();
+  let count = 0;
+  for(const key in map){
+    batch.set(db.collection('products').doc(), { ...map[key], normName:key, restored:true });
+    count++;
+  }
+  await batch.commit();
+  alert(`✅ ${count}টি প্রোডাক্ট তৈরি হয়েছে!`);
+  loadProducts();
+}
+</script>
+</body>
+</html>
